@@ -1,0 +1,1154 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<HelpTOC>
+
+  <HelpTOCNode Id="4662c701-7faa-46b5-8965-810c570fff45" Title="Albatross.CodeGen" Url="html/DCDDD28E.htm">
+    <HelpTOCNode Id="7ad9bfa3-da6e-4960-a1d0-b4975ef0f617" Title="CodeGeneratorAttribute Class" Url="html/811A94CE.htm">
+      <HelpTOCNode Title="CodeGeneratorAttribute Constructor " Url="html/8B06C8FC.htm" />
+      <HelpTOCNode Title="CodeGeneratorAttribute Properties" Url="html/F448E169.htm" />
+      <HelpTOCNode Title="CodeGeneratorAttribute Methods" Url="html/5B28FC20.htm" />
+    </HelpTOCNode>
+    <HelpTOCNode Id="cc2823c5-bd65-43a9-921a-1492271ba7b8" Title="CodeGenNotRegisteredException Class" Url="html/11C3B4E3.htm">
+      <HelpTOCNode Title="CodeGenNotRegisteredException Constructor " Url="html/6B2E7BB9.htm" />
+      <HelpTOCNode Title="CodeGenNotRegisteredException Properties" Url="html/446B913A.htm" />
+      <HelpTOCNode Title="CodeGenNotRegisteredException Methods" Url="html/6B56BB80.htm" />
+      <HelpTOCNode Title="CodeGenNotRegisteredException Events" Url="html/7598E96B.htm" />
+    </HelpTOCNode>
+    <HelpTOCNode Id="14b46fbc-770d-414b-92f3-e4fecd6195d8" Title="Composite Class" Url="html/9629588.htm">
+      <HelpTOCNode Title="Composite Constructor " Url="html/39ACF431.htm" />
+      <HelpTOCNode Id="f7221274-e5f6-4e5e-b10a-9b93135ea608" Title="Composite Properties" Url="html/BC25F252.htm">
+        <HelpTOCNode Title="Category Property " Url="html/F2601BC9.htm" />
+        <HelpTOCNode Title="Description Property " Url="html/4D40C8B0.htm" />
+        <HelpTOCNode Title="Generators Property " Url="html/192ACEF5.htm" />
+        <HelpTOCNode Title="Name Property " Url="html/1DB346C5.htm" />
+        <HelpTOCNode Title="Seperator Property " Url="html/D2EF9607.htm" />
+        <HelpTOCNode Title="SourceType Property " Url="html/A527736D.htm" />
+        <HelpTOCNode Title="Target Property " Url="html/C03714FF.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Title="Composite Methods" Url="html/85114B2E.htm" />
+    </HelpTOCNode>
+    <HelpTOCNode Id="a7df7086-e350-4c47-ad3b-79edbb69c262" Title="CompositeCodeGenerator Class" Url="html/6822AF00.htm">
+      <HelpTOCNode Title="CompositeCodeGenerator Constructor " Url="html/17F532E7.htm" />
+      <HelpTOCNode Id="bd4f1950-0315-4127-ac74-3986f367515d" Title="CompositeCodeGenerator Properties" Url="html/CF1D0018.htm">
+        <HelpTOCNode Title="Category Property " Url="html/207EF351.htm" />
+        <HelpTOCNode Title="Description Property " Url="html/703E8371.htm" />
+        <HelpTOCNode Title="Name Property " Url="html/705A7F7D.htm" />
+        <HelpTOCNode Title="Seperator Property " Url="html/473707EC.htm" />
+        <HelpTOCNode Title="SourceType Property " Url="html/6FFAE4C8.htm" />
+        <HelpTOCNode Title="Target Property " Url="html/AC176F7F.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="429569b9-bb34-4aa8-a016-8391582a8380" Title="CompositeCodeGenerator Methods" Url="html/24C9FDDF.htm">
+        <HelpTOCNode Title="Build Method " Url="html/1AD9BE56.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="dc437b82-9c7a-49d7-aece-67f3d0128c94" Title="ContainerControlledCodeGenFactory Class" Url="html/DD4BB53F.htm">
+      <HelpTOCNode Title="ContainerControlledCodeGenFactory Constructor " Url="html/D7AFE545.htm" />
+      <HelpTOCNode Id="0915fa05-6426-4ec3-b86a-c208b4b2acf8" Title="ContainerControlledCodeGenFactory Properties" Url="html/A173ED6D.htm">
+        <HelpTOCNode Title="Registrations Property " Url="html/643AAF64.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="eaf96b07-a3e4-44b3-8532-3f82e3e0c5c6" Title="ContainerControlledCodeGenFactory Methods" Url="html/9BA3D712.htm">
+        <HelpTOCNode Id="aa606860-321c-4640-816b-bc8750b62f6a" Title="Get Method " Url="html/1727EBC3.htm">
+          <HelpTOCNode Title="Get(T) Method (String)" Url="html/7B141F9F.htm" />
+          <HelpTOCNode Title="Get Method (Type, String)" Url="html/57480A54.htm" />
+        </HelpTOCNode>
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="57867bdd-2fad-4ad9-bfd3-2763924ef95d" Title="CSharpExtension Class" Url="html/DC2EC11C.htm">
+      <HelpTOCNode Id="df706a0b-3499-4ebf-96b5-5d57a15109c4" Title="CSharpExtension Methods" Url="html/A464C374.htm">
+        <HelpTOCNode Title="AsString Method " Url="html/7E1672F0.htm" />
+        <HelpTOCNode Title="BaseClass Method " Url="html/FE4E27A3.htm" />
+        <HelpTOCNode Title="BindableGetter Method " Url="html/81152B54.htm" />
+        <HelpTOCNode Title="BindableSetter Method " Url="html/81152CD8.htm" />
+        <HelpTOCNode Title="ClassName Method " Url="html/A020750A.htm" />
+        <HelpTOCNode Title="CloseScope Method " Url="html/C9FFA731.htm" />
+        <HelpTOCNode Title="Constructor Method " Url="html/78D7CEB5.htm" />
+        <HelpTOCNode Title="EmptyScope Method " Url="html/B35E3928.htm" />
+        <HelpTOCNode Title="EndRegion Method " Url="html/DB971B54.htm" />
+        <HelpTOCNode Title="GetTypeName Method " Url="html/102F33B5.htm" />
+        <HelpTOCNode Title="Join Method " Url="html/509A60DF.htm" />
+        <HelpTOCNode Title="Literal Method " Url="html/618E9076.htm" />
+        <HelpTOCNode Title="Method Method " Url="html/63AF9799.htm" />
+        <HelpTOCNode Id="2b13df77-db98-4ba1-8971-63d8036afffb" Title="MethodParam Method " Url="html/E5A6BD68.htm">
+          <HelpTOCNode Title="MethodParam(T) Method (StringBuilder, String)" Url="html/F7A20AC6.htm" />
+          <HelpTOCNode Title="MethodParam Method (StringBuilder, Type, String)" Url="html/2F8B01D6.htm" />
+        </HelpTOCNode>
+        <HelpTOCNode Title="OpenScope Method " Url="html/C4C6F5DC.htm" />
+        <HelpTOCNode Title="Override Method " Url="html/36FBF2E2.htm" />
+        <HelpTOCNode Title="Pad Method " Url="html/2584637E.htm" />
+        <HelpTOCNode Title="PropertyAssignment Method " Url="html/890BF60B.htm" />
+        <HelpTOCNode Title="Public Method " Url="html/94D490AC.htm" />
+        <HelpTOCNode Title="PublicClass Method " Url="html/C6301203.htm" />
+        <HelpTOCNode Title="PublicProperty Method " Url="html/675673E.htm" />
+        <HelpTOCNode Title="Region Method " Url="html/21FFD877.htm" />
+        <HelpTOCNode Title="Terminate Method " Url="html/AA331E78.htm" />
+        <HelpTOCNode Title="ToGenericTypeString Method " Url="html/3D072577.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="1a56d9a6-89da-4ebc-9261-d54b9f815776" Title="Extension Class" Url="html/E0930E40.htm">
+      <HelpTOCNode Id="83786823-98d2-4703-bc79-430f084d074d" Title="Extension Methods" Url="html/CD14EBE7.htm">
+        <HelpTOCNode Title="FindCodeGenerator Method " Url="html/102DE2FB.htm" />
+        <HelpTOCNode Title="GetAssemblyResource Method " Url="html/C3ED44E1.htm" />
+        <HelpTOCNode Title="GetConnectionString Method " Url="html/A25F52E3.htm" />
+        <HelpTOCNode Title="GetGeneratorName Method " Url="html/B6268AD2.htm" />
+        <HelpTOCNode Title="GetName Method " Url="html/DD81418D.htm" />
+        <HelpTOCNode Title="GetSourceType Method " Url="html/5849F408.htm" />
+        <HelpTOCNode Title="LoadType Method " Url="html/6F6CA697.htm" />
+        <HelpTOCNode Title="NewSqlTableComposite Method " Url="html/E6F19C8E.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="4f8b23db-8da4-4be3-85b8-53256cd93d1a" Title="ICodeGenerator Interface" Url="html/E61B69D.htm">
+      <HelpTOCNode Id="0ffb2153-9967-4967-970d-536d6a22b3b2" Title="ICodeGenerator Properties" Url="html/E219D362.htm">
+        <HelpTOCNode Title="Category Property " Url="html/2F35D1F2.htm" />
+        <HelpTOCNode Title="Description Property " Url="html/5A8F47D5.htm" />
+        <HelpTOCNode Title="Name Property " Url="html/B3CC87C1.htm" />
+        <HelpTOCNode Title="SourceType Property " Url="html/E46B7675.htm" />
+        <HelpTOCNode Title="Target Property " Url="html/944ABB18.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="a7aee046-2c6e-4cdc-bddb-28e816079e07" Title="ICodeGenerator Methods" Url="html/1896FC9F.htm">
+        <HelpTOCNode Title="Build Method " Url="html/3E8AA2A6.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="e2302e17-b658-4866-82cd-a4c4cca81472" Title="ICodeGenerator(T) Interface" Url="html/919CCE29.htm">
+      <HelpTOCNode Title="ICodeGenerator(T) Properties" Url="html/5B3D69CD.htm" />
+      <HelpTOCNode Id="4b1419f3-f78e-4953-9e0f-36e38c2a6046" Title="ICodeGenerator(T) Methods" Url="html/EC4B3B10.htm">
+        <HelpTOCNode Id="926d3f5a-ad24-4b75-9a11-7a54f36f1ac9" Title="Build Method " Url="html/4E5C1904.htm">
+          <HelpTOCNode Title="Build Method (StringBuilder, T, Object, ICodeGeneratorFactory)" Url="html/308F0220.htm" />
+        </HelpTOCNode>
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="c4251b39-63f7-433d-b2d8-ff30c39eb57b" Title="ICodeGeneratorFactory Interface" Url="html/1FFDA092.htm">
+      <HelpTOCNode Id="c4711b97-40de-4aa9-8425-5c5e2092a7f3" Title="ICodeGeneratorFactory Properties" Url="html/61C419A5.htm">
+        <HelpTOCNode Title="Registrations Property " Url="html/A4AA91CA.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="693c70bc-1937-4315-9259-ed620ee1cb20" Title="ICodeGeneratorFactory Methods" Url="html/6BA9801C.htm">
+        <HelpTOCNode Id="9124fe0c-4d13-426a-afba-72aca3977f3f" Title="Get Method " Url="html/C0A98571.htm">
+          <HelpTOCNode Title="Get(T) Method (String)" Url="html/9A55CE6A.htm" />
+          <HelpTOCNode Title="Get Method (Type, String)" Url="html/F9200888.htm" />
+        </HelpTOCNode>
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="19b5f6b6-5f3e-4359-9217-7c23b3b49650" Title="ISourceTypeFactory Interface" Url="html/69EEBFD8.htm">
+      <HelpTOCNode Id="23478adc-8d09-4255-8dc9-07aea7865f27" Title="ISourceTypeFactory Methods" Url="html/6509B6B9.htm">
+        <HelpTOCNode Title="Get Method " Url="html/BE56B339.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="9d9fa3b9-67ed-4b84-a2b0-d8780b356164" Title="Scenario Class" Url="html/C442B762.htm">
+      <HelpTOCNode Title="Scenario Constructor " Url="html/59E23365.htm" />
+      <HelpTOCNode Id="9dce2550-9d18-4019-8820-a5b56c9e44b7" Title="Scenario Properties" Url="html/C7A6080C.htm">
+        <HelpTOCNode Title="Category Property " Url="html/4F5288CF.htm" />
+        <HelpTOCNode Title="Description Property " Url="html/580A3EC2.htm" />
+        <HelpTOCNode Title="Name Property " Url="html/2C19A9EB.htm" />
+        <HelpTOCNode Title="Steps Property " Url="html/DFB63AB7.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Title="Scenario Methods" Url="html/366B8F1E.htm" />
+    </HelpTOCNode>
+    <HelpTOCNode Id="89841fd7-593a-4fdc-8f2f-55fb10eee068" Title="ScenarioGenerator Class" Url="html/E84A585A.htm">
+      <HelpTOCNode Title="ScenarioGenerator Constructor " Url="html/1B083B1.htm" />
+      <HelpTOCNode Id="ad724d46-96a4-4a85-af4f-d90105adda9f" Title="ScenarioGenerator Properties" Url="html/8110F0A5.htm">
+        <HelpTOCNode Title="Category Property " Url="html/4BD8623F.htm" />
+        <HelpTOCNode Title="Description Property " Url="html/3A16E22F.htm" />
+        <HelpTOCNode Title="Name Property " Url="html/BF869F11.htm" />
+        <HelpTOCNode Title="SourceType Property " Url="html/5FDFF4E.htm" />
+        <HelpTOCNode Title="Target Property " Url="html/4DF49793.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="bfb066d0-43b7-4ef3-bfa9-95adfadbabc4" Title="ScenarioGenerator Methods" Url="html/46147EE9.htm">
+        <HelpTOCNode Id="17b73932-6124-480e-8d02-fbec5abed942" Title="Build Method " Url="html/682C1A0A.htm">
+          <HelpTOCNode Title="Build Method (StringBuilder, Scenario, Object, ICodeGeneratorFactory)" Url="html/7CAA82D3.htm" />
+          <HelpTOCNode Title="Build Method (StringBuilder, Object, Object, ICodeGeneratorFactory)" Url="html/DEFDB77E.htm" />
+        </HelpTOCNode>
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="1f30d26f-c854-4715-8658-13e3df3f3dab" Title="ScenarioNotRegisteredException Class" Url="html/7143A45F.htm">
+      <HelpTOCNode Title="ScenarioNotRegisteredException Constructor " Url="html/509D99BB.htm" />
+      <HelpTOCNode Title="ScenarioNotRegisteredException Properties" Url="html/16AB6CC4.htm" />
+      <HelpTOCNode Title="ScenarioNotRegisteredException Methods" Url="html/46960CA5.htm" />
+      <HelpTOCNode Title="ScenarioNotRegisteredException Events" Url="html/18738C7A.htm" />
+    </HelpTOCNode>
+    <HelpTOCNode Id="2f1a5989-2911-407f-bd3a-f542e89d48f4" Title="SourceType Class" Url="html/A71CC876.htm">
+      <HelpTOCNode Title="SourceType Constructor " Url="html/B4C3B167.htm" />
+      <HelpTOCNode Id="d578408c-b0d1-4f15-88fc-5921e14d00b9" Title="SourceType Properties" Url="html/A097DF62.htm">
+        <HelpTOCNode Title="Description Property " Url="html/4316E416.htm" />
+        <HelpTOCNode Title="ObjectType Property " Url="html/C54CACED.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Title="SourceType Methods" Url="html/C03C6490.htm" />
+    </HelpTOCNode>
+    <HelpTOCNode Id="3d10a49d-38d9-4909-b301-e2cd8f060999" Title="SourceTypeAttribute Class" Url="html/9B16239.htm">
+      <HelpTOCNode Title="SourceTypeAttribute Constructor " Url="html/5259D1E8.htm" />
+      <HelpTOCNode Id="fe38814f-090b-4a0f-abbe-f5f453c8e20f" Title="SourceTypeAttribute Properties" Url="html/4E4FA03E.htm">
+        <HelpTOCNode Title="Description Property " Url="html/F7418E02.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Title="SourceTypeAttribute Methods" Url="html/13CFA8D9.htm" />
+    </HelpTOCNode>
+    <HelpTOCNode Id="7e6b6ba7-bf2a-428f-8b71-6265a27c3f55" Title="SQLExtension Class" Url="html/D4C0DEE8.htm">
+      <HelpTOCNode Id="0f5eea0d-0133-4c8e-8a8c-919f937c3145" Title="SQLExtension Methods" Url="html/601E44D4.htm">
+        <HelpTOCNode Title="EscapeName Method " Url="html/12D84933.htm" />
+        <HelpTOCNode Title="IsBoolean Method " Url="html/B03E2CF4.htm" />
+        <HelpTOCNode Title="IsDateTime Method " Url="html/C2A6D52.htm" />
+        <HelpTOCNode Title="IsNumeric Method " Url="html/5F2B4939.htm" />
+        <HelpTOCNode Title="IsString Method " Url="html/93F876F4.htm" />
+        <HelpTOCNode Title="Match Method " Url="html/31EE9B78.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="4b80b5a2-3e44-42d6-ab1f-f99f4252b7bb" Title="Step Class" Url="html/97A19E51.htm">
+      <HelpTOCNode Title="Step Constructor " Url="html/E8F1AF0.htm" />
+      <HelpTOCNode Id="67e934c9-5eef-462a-9314-e6008ed03e8d" Title="Step Properties" Url="html/F0AECD2B.htm">
+        <HelpTOCNode Title="Generator Property " Url="html/C8D096C2.htm" />
+        <HelpTOCNode Title="Options Property " Url="html/C602184E.htm" />
+        <HelpTOCNode Title="Source Property " Url="html/EC727BC5.htm" />
+        <HelpTOCNode Title="SourceType Property " Url="html/C240978E.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Title="Step Methods" Url="html/3BEDAC3D.htm" />
+    </HelpTOCNode>
+    <HelpTOCNode Id="139d1961-671c-4394-962d-1f9d990c9939" Title="StepConverter Class" Url="html/2B39026A.htm">
+      <HelpTOCNode Title="StepConverter Constructor " Url="html/233E996.htm" />
+      <HelpTOCNode Id="19f6791b-1733-4ff5-b767-64355238d514" Title="StepConverter Properties" Url="html/61288561.htm">
+        <HelpTOCNode Title="CanRead Property " Url="html/9C226647.htm" />
+        <HelpTOCNode Title="CanWrite Property " Url="html/29A1A7EC.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="f3fa66b7-2280-44e9-8775-7b98dc55e3e9" Title="StepConverter Methods" Url="html/6CF604CC.htm">
+        <HelpTOCNode Title="CanConvert Method " Url="html/7A6C7BC8.htm" />
+        <HelpTOCNode Title="ReadJson Method " Url="html/B8B7B758.htm" />
+        <HelpTOCNode Title="WriteJson Method " Url="html/F8048E22.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="5518d3a8-4ad2-4cf6-bd62-4d8dfe965fde" Title="StringBuilderExtension Class" Url="html/6A4420F2.htm">
+      <HelpTOCNode Id="32d3924d-895f-4ef9-8529-7e3bd66ce693" Title="StringBuilderExtension Methods" Url="html/EABCF067.htm">
+        <HelpTOCNode Title="AppendChar Method " Url="html/EB48C483.htm" />
+        <HelpTOCNode Title="CloseParenthesis Method " Url="html/97DA37EB.htm" />
+        <HelpTOCNode Title="CloseSquareBracket Method " Url="html/A90CDEC2.htm" />
+        <HelpTOCNode Title="Comma Method " Url="html/8743BAD.htm" />
+        <HelpTOCNode Title="Dot Method " Url="html/76337BD7.htm" />
+        <HelpTOCNode Title="OpenParenthesis Method " Url="html/5FCF68D7.htm" />
+        <HelpTOCNode Title="OpenSquareBracket Method " Url="html/9EA5D21F.htm" />
+        <HelpTOCNode Title="Semicolon Method " Url="html/630D2A0.htm" />
+        <HelpTOCNode Title="Space Method " Url="html/9CCBDB18.htm" />
+        <HelpTOCNode Title="Tab Method " Url="html/2C717BCD.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+  </HelpTOCNode>
+  <HelpTOCNode Id="e869e0b3-83a9-4a69-a790-0fb1887b13a7" Title="Albatross.CodeGen.CSharp" Url="html/75D6657F.htm">
+    <HelpTOCNode Id="ea7b7033-7f5b-4da0-97fa-e287e6396bb9" Title="Class1 Class" Url="html/F8906B56.htm">
+      <HelpTOCNode Title="Class1 Constructor " Url="html/F9C94FD0.htm" />
+      <HelpTOCNode Title="Class1 Methods" Url="html/723079B2.htm" />
+    </HelpTOCNode>
+    <HelpTOCNode Id="1b2dfdd3-94b8-49ad-a1e6-1aff277984f7" Title="ObjectType Class" Url="html/F5A8AC2F.htm">
+      <HelpTOCNode Title="ObjectType Constructor " Url="html/47AE2006.htm" />
+      <HelpTOCNode Id="12c4161a-0cfa-4709-95d9-8fd0d115f259" Title="ObjectType Properties" Url="html/35DB0344.htm">
+        <HelpTOCNode Title="AssemblyLocation Property " Url="html/FEF6B3A8.htm" />
+        <HelpTOCNode Title="ClassName Property " Url="html/554A3410.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Title="ObjectType Methods" Url="html/1D0EC2EF.htm" />
+    </HelpTOCNode>
+  </HelpTOCNode>
+  <HelpTOCNode Id="825a0967-ab96-48c4-8f4d-1a83bf65c560" Title="Albatross.CodeGen.Database" Url="html/E11F5D98.htm">
+    <HelpTOCNode Id="7a0fe960-752c-453b-920a-0ed66eaae1a3" Title="BuiltInColumn Class" Url="html/5ACBCD3.htm">
+      <HelpTOCNode Title="BuiltInColumn Constructor " Url="html/30C5FEAE.htm" />
+      <HelpTOCNode Id="38b92f02-c97b-41bb-84b1-1950fd28dfa1" Title="BuiltInColumn Properties" Url="html/409F80E5.htm">
+        <HelpTOCNode Title="Name Property " Url="html/2C6BD47D.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="a8cf4b7b-b4dc-4301-9d2c-7c18a1e31dfa" Title="BuiltInColumn Methods" Url="html/A101E707.htm">
+        <HelpTOCNode Title="Match Method " Url="html/6C3F75F0.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="1b934689-92d0-4591-bd56-8bd74099b855" Title="BuiltInColumnNotRegisteredException Class" Url="html/DA2143.htm">
+      <HelpTOCNode Title="BuiltInColumnNotRegisteredException Constructor " Url="html/E78E093D.htm" />
+      <HelpTOCNode Title="BuiltInColumnNotRegisteredException Properties" Url="html/5818CA0E.htm" />
+      <HelpTOCNode Title="BuiltInColumnNotRegisteredException Methods" Url="html/8D20AE49.htm" />
+      <HelpTOCNode Title="BuiltInColumnNotRegisteredException Events" Url="html/5013869F.htm" />
+    </HelpTOCNode>
+    <HelpTOCNode Id="0c8dd0f9-214e-454d-b3b0-17924e9b702e" Title="Column Class" Url="html/9459F463.htm">
+      <HelpTOCNode Title="Column Constructor " Url="html/84C6B6FC.htm" />
+      <HelpTOCNode Id="57df4138-b929-4586-b18d-8569c3721d0c" Title="Column Properties" Url="html/159681DD.htm">
+        <HelpTOCNode Title="ComputedColumn Property " Url="html/14B1A597.htm" />
+        <HelpTOCNode Title="DataType Property " Url="html/8F1E92EC.htm" />
+        <HelpTOCNode Title="Expression Property " Url="html/EA6A8423.htm" />
+        <HelpTOCNode Title="IdentityColumn Property " Url="html/E4CF831B.htm" />
+        <HelpTOCNode Title="IsNullable Property " Url="html/2EBF6E9F.htm" />
+        <HelpTOCNode Title="MaxLength Property " Url="html/338D96C.htm" />
+        <HelpTOCNode Title="Name Property " Url="html/4C2C975E.htm" />
+        <HelpTOCNode Title="OrdinalPosition Property " Url="html/74A5B7BF.htm" />
+        <HelpTOCNode Title="Precision Property " Url="html/3FB7E58E.htm" />
+        <HelpTOCNode Title="Scale Property " Url="html/F54804C.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Title="Column Methods" Url="html/D0F1E37.htm" />
+    </HelpTOCNode>
+    <HelpTOCNode Id="3cf24008-7415-4514-a2b3-2aa785837d92" Title="ColumnNotFoundException Class" Url="html/E7D5382F.htm">
+      <HelpTOCNode Id="f93d61d1-f881-4150-86ce-8ad3be49a444" Title="ColumnNotFoundException Constructor " Url="html/FBFC8CA7.htm">
+        <HelpTOCNode Title="ColumnNotFoundException Constructor (DatabaseObject)" Url="html/9DEE8EFA.htm" />
+        <HelpTOCNode Title="ColumnNotFoundException Constructor (Table)" Url="html/951FB9A2.htm" />
+        <HelpTOCNode Title="ColumnNotFoundException Constructor (String, String)" Url="html/9BAB9A2.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Title="ColumnNotFoundException Properties" Url="html/3C068C98.htm" />
+      <HelpTOCNode Title="ColumnNotFoundException Methods" Url="html/9995D875.htm" />
+      <HelpTOCNode Title="ColumnNotFoundException Events" Url="html/95BCD7AA.htm" />
+    </HelpTOCNode>
+    <HelpTOCNode Id="35ff59c4-fcd0-4466-b077-bbfdaf58e92d" Title="DatabaseObject Class" Url="html/69114895.htm">
+      <HelpTOCNode Title="DatabaseObject Constructor " Url="html/D3EB3EBB.htm" />
+      <HelpTOCNode Id="efc1638e-b91d-48f8-802e-559c5bae608b" Title="DatabaseObject Properties" Url="html/1B663DEF.htm">
+        <HelpTOCNode Title="Name Property " Url="html/86E217E3.htm" />
+        <HelpTOCNode Title="Schema Property " Url="html/C2D16AC2.htm" />
+        <HelpTOCNode Title="Server Property " Url="html/9E9F8D8.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Title="DatabaseObject Methods" Url="html/937DD29F.htm" />
+    </HelpTOCNode>
+    <HelpTOCNode Title="FilterOption Enumeration" Url="html/F9FEACF1.htm" />
+    <HelpTOCNode Id="376f31ed-52d2-4ce1-ab7b-86ba30ffb077" Title="IBuiltInColumnFactory Interface" Url="html/DC9F5529.htm">
+      <HelpTOCNode Id="55851275-b169-4b9c-9476-617551670958" Title="IBuiltInColumnFactory Methods" Url="html/746C89E3.htm">
+        <HelpTOCNode Title="Get Method " Url="html/5C90F1FC.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="0e92e73c-b075-4e4f-b55a-7bdb6d751037" Title="IColumnSqlTypeBuilder Interface" Url="html/1B38202.htm">
+      <HelpTOCNode Id="3fe3f9ec-e2ba-44ca-88c6-ac51328b5b48" Title="IColumnSqlTypeBuilder Methods" Url="html/4DD57C6D.htm">
+        <HelpTOCNode Id="a7c91f75-7d39-4189-a87c-39b85109e7ea" Title="Build Method " Url="html/B8570795.htm">
+          <HelpTOCNode Title="Build Method (Column)" Url="html/FADBBEFC.htm" />
+          <HelpTOCNode Title="Build Method (StringBuilder, Column)" Url="html/F09584D1.htm" />
+        </HelpTOCNode>
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="fe66a8cd-65bc-4da5-94c4-6719f1129cc7" Title="ICreateVariable Interface" Url="html/8A2E037A.htm">
+      <HelpTOCNode Id="99b67d4e-3488-4d21-a2c5-0a9207d93adb" Title="ICreateVariable Methods" Url="html/6CECFC4C.htm">
+        <HelpTOCNode Title="Create Method " Url="html/25B032A3.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="36df166c-6270-40d0-9972-2ee34ce57f50" Title="IdentityColumnNotFoundException Class" Url="html/5A7A6C19.htm">
+      <HelpTOCNode Id="03cb2878-6f8c-4105-bfcb-e88d109bd40e" Title="IdentityColumnNotFoundException Constructor " Url="html/E28E054C.htm">
+        <HelpTOCNode Title="IdentityColumnNotFoundException Constructor (DatabaseObject)" Url="html/D0301BA5.htm" />
+        <HelpTOCNode Title="IdentityColumnNotFoundException Constructor (Table)" Url="html/1F14AB44.htm" />
+        <HelpTOCNode Title="IdentityColumnNotFoundException Constructor (String, String)" Url="html/C143AB44.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Title="IdentityColumnNotFoundException Properties" Url="html/EF44D7F6.htm" />
+      <HelpTOCNode Title="IdentityColumnNotFoundException Methods" Url="html/D4CEE30A.htm" />
+      <HelpTOCNode Title="IdentityColumnNotFoundException Events" Url="html/32B9C111.htm" />
+    </HelpTOCNode>
+    <HelpTOCNode Id="0bd9f53f-bdf8-4557-b17e-27a758bb5514" Title="IGetCSharpType Interface" Url="html/108E0FC1.htm">
+      <HelpTOCNode Id="6f90c892-3b7c-426e-87a5-d0ab8c01c308" Title="IGetCSharpType Methods" Url="html/4E4DB6DF.htm">
+        <HelpTOCNode Title="Get Method " Url="html/D12FF4F0.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="f998bb21-8f07-4bca-8359-bae921458baf" Title="IGetTableColumns Interface" Url="html/5B003BE5.htm">
+      <HelpTOCNode Id="9cb4b2bd-22f8-4cbb-8bab-92a958a7455b" Title="IGetTableColumns Methods" Url="html/6E45E2A3.htm">
+        <HelpTOCNode Id="eb4041e3-6510-4771-a8dc-202740ccc8d9" Title="Get Method " Url="html/128C5AC6.htm">
+          <HelpTOCNode Title="Get Method (DatabaseObject)" Url="html/F6ADD8AB.htm" />
+          <HelpTOCNode Title="Get Method (Table)" Url="html/77B65AB3.htm" />
+        </HelpTOCNode>
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="be6fa480-8ebd-4171-8a8f-40b7cdbd8f79" Title="IGetTableIdentityColumn Interface" Url="html/2B29757D.htm">
+      <HelpTOCNode Id="3ebbe652-495a-4e7a-803f-e7dfcd6b9b74" Title="IGetTableIdentityColumn Methods" Url="html/3FC931F0.htm">
+        <HelpTOCNode Id="4c04f660-7ccf-47b4-b0e7-4462f53f4f6e" Title="Get Method " Url="html/76EEBF47.htm">
+          <HelpTOCNode Title="Get Method (DatabaseObject)" Url="html/67066435.htm" />
+          <HelpTOCNode Title="Get Method (Table)" Url="html/A9B49457.htm" />
+        </HelpTOCNode>
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="e1ff84e1-479f-41f4-939c-7743ac695d5f" Title="IGetTablePrimaryKey Interface" Url="html/E6BEDFFE.htm">
+      <HelpTOCNode Id="e953e1e0-44d2-4db6-8dd7-0aa1e2ad67c8" Title="IGetTablePrimaryKey Methods" Url="html/C37B9649.htm">
+        <HelpTOCNode Id="aebb46b5-bce5-4ecc-8b4f-fe96508e6b88" Title="Get Method " Url="html/9D8BE571.htm">
+          <HelpTOCNode Title="Get Method (DatabaseObject)" Url="html/D4B4A7F2.htm" />
+          <HelpTOCNode Title="Get Method (Table)" Url="html/7D3EB1A8.htm" />
+        </HelpTOCNode>
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="de3919fb-eb88-4d67-b59f-6f88b5e26766" Title="IGetVariable Interface" Url="html/FEA90F80.htm">
+      <HelpTOCNode Id="1021f76c-acff-4bbe-8657-d6a786547720" Title="IGetVariable Methods" Url="html/A494C3DF.htm">
+        <HelpTOCNode Title="Get Method " Url="html/8B72019A.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="bee43a78-3308-41dc-a9a3-2f1f3c034740" Title="IGetVariableName Interface" Url="html/8022CD59.htm">
+      <HelpTOCNode Id="40096a27-e1d9-4888-8509-b219a0d789ac" Title="IGetVariableName Methods" Url="html/EB6CA5EB.htm">
+        <HelpTOCNode Title="Get Method " Url="html/415B6A4D.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="aaf12953-d026-43b7-8a94-15f7e4408081" Title="ParamCollection Class" Url="html/182CF3CC.htm">
+      <HelpTOCNode Title="ParamCollection Constructor " Url="html/6F5B2854.htm" />
+      <HelpTOCNode Title="ParamCollection Properties" Url="html/DA444603.htm" />
+      <HelpTOCNode Title="ParamCollection Methods" Url="html/3EDC8C5F.htm" />
+    </HelpTOCNode>
+    <HelpTOCNode Id="9328d578-6a42-4e85-adef-81bae7a6e949" Title="PrimaryKeyNotFoundException Class" Url="html/C73F6BFA.htm">
+      <HelpTOCNode Id="d8439910-124b-4590-8e0a-69cd4869a974" Title="PrimaryKeyNotFoundException Constructor " Url="html/82F23F2C.htm">
+        <HelpTOCNode Title="PrimaryKeyNotFoundException Constructor (DatabaseObject)" Url="html/7FF78716.htm" />
+        <HelpTOCNode Title="PrimaryKeyNotFoundException Constructor (Table)" Url="html/3396D35A.htm" />
+        <HelpTOCNode Title="PrimaryKeyNotFoundException Constructor (String, String)" Url="html/9167D35A.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Title="PrimaryKeyNotFoundException Properties" Url="html/4096AB8D.htm" />
+      <HelpTOCNode Title="PrimaryKeyNotFoundException Methods" Url="html/289570A9.htm" />
+      <HelpTOCNode Title="PrimaryKeyNotFoundException Events" Url="html/F2008A4A.htm" />
+    </HelpTOCNode>
+    <HelpTOCNode Id="d14e4919-0f69-4219-ac1d-29f7a48d5b1b" Title="Server Class" Url="html/6EC1F214.htm">
+      <HelpTOCNode Title="Server Constructor " Url="html/4B9A02B6.htm" />
+      <HelpTOCNode Id="833c72f9-d2a9-489b-b7b6-cde18b9b5d07" Title="Server Properties" Url="html/8C8D1F5B.htm">
+        <HelpTOCNode Title="ConnectionString Property " Url="html/66A654BB.htm" />
+        <HelpTOCNode Title="DataSource Property " Url="html/AA1369F7.htm" />
+        <HelpTOCNode Title="InitialCatalog Property " Url="html/BBAB1089.htm" />
+        <HelpTOCNode Title="Password Property " Url="html/CABAE2B8.htm" />
+        <HelpTOCNode Title="SSPI Property " Url="html/C8BE8075.htm" />
+        <HelpTOCNode Title="UserName Property " Url="html/BF2D105F.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Title="Server Methods" Url="html/125451EA.htm" />
+    </HelpTOCNode>
+    <HelpTOCNode Id="d95fd8a1-f1e3-48a0-8c96-799af493ff02" Title="SqlQueryOption Class" Url="html/922949C4.htm">
+      <HelpTOCNode Title="SqlQueryOption Constructor " Url="html/AB82DC68.htm" />
+      <HelpTOCNode Id="e1dfa71b-6d89-4007-abc0-c0563c16d636" Title="SqlQueryOption Properties" Url="html/36E4F478.htm">
+        <HelpTOCNode Title="ExcludePrimaryKey Property " Url="html/7D52FE44.htm" />
+        <HelpTOCNode Title="Expressions Property " Url="html/8AC93119.htm" />
+        <HelpTOCNode Title="Filter Property " Url="html/B986F5BA.htm" />
+        <HelpTOCNode Title="Variables Property " Url="html/A9A16DB2.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Title="SqlQueryOption Methods" Url="html/2A3BBABC.htm" />
+    </HelpTOCNode>
+    <HelpTOCNode Id="e173de62-fce3-4d9a-93db-99d3206466a0" Title="StoredProcedure Class" Url="html/373D552C.htm">
+      <HelpTOCNode Title="StoredProcedure Constructor " Url="html/5C902151.htm" />
+      <HelpTOCNode Id="cabf6b5e-c5fd-41f4-9432-1d4dc9f19e56" Title="StoredProcedure Properties" Url="html/4F054A22.htm">
+        <HelpTOCNode Title="Name Property " Url="html/B55D9713.htm" />
+        <HelpTOCNode Title="Schema Property " Url="html/CBC2162F.htm" />
+        <HelpTOCNode Title="Server Property " Url="html/47AFF13D.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Title="StoredProcedure Methods" Url="html/A7C24A90.htm" />
+    </HelpTOCNode>
+    <HelpTOCNode Id="7f42aa50-cddf-46ab-bfac-c607ca124974" Title="Table Class" Url="html/F8EC018E.htm">
+      <HelpTOCNode Title="Table Constructor " Url="html/DB8E937A.htm" />
+      <HelpTOCNode Id="c32e3af6-de3a-413a-9e1b-3a6b4517c1f4" Title="Table Properties" Url="html/288467E6.htm">
+        <HelpTOCNode Title="Name Property " Url="html/C50364B2.htm" />
+        <HelpTOCNode Title="Schema Property " Url="html/48903BF6.htm" />
+        <HelpTOCNode Title="Server Property " Url="html/72620FB2.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Title="Table Methods" Url="html/22A5DB43.htm" />
+    </HelpTOCNode>
+  </HelpTOCNode>
+  <HelpTOCNode Id="829e9c09-3c55-4cc0-9f43-c04e53d85ade" Title="Albatross.CodeGen.PowerShell" Url="html/73820E42.htm">
+    <HelpTOCNode Id="65bf961b-c4b5-4870-a529-d3c20967f0ae" Title="BaseCmdlet(T) Class" Url="html/19A92775.htm">
+      <HelpTOCNode Title="BaseCmdlet(T) Constructor " Url="html/FA691AB2.htm" />
+      <HelpTOCNode Id="5b22b948-7e3e-427d-a871-555eea2cef94" Title="BaseCmdlet(T) Properties" Url="html/43F99D5D.htm">
+        <HelpTOCNode Title="Factory Property " Url="html/D8B1CF12.htm" />
+        <HelpTOCNode Title="Handle Property " Url="html/320FDF19.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="3e94d918-56df-401a-a387-b5e4626f40a4" Title="BaseCmdlet(T) Methods" Url="html/F1BFCBA9.htm">
+        <HelpTOCNode Title="BeginProcessing Method " Url="html/5AADB77A.htm" />
+        <HelpTOCNode Title="GetHandle Method " Url="html/A7DF7F3E.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="f085988a-5332-403b-8063-4e329b26d30e" Title="GetCodeGenerator Class" Url="html/38CA404C.htm">
+      <HelpTOCNode Title="GetCodeGenerator Constructor " Url="html/C61DDAE0.htm" />
+      <HelpTOCNode Id="3109da8e-c24a-4c4e-9cf5-e80fb810c50f" Title="GetCodeGenerator Properties" Url="html/782D7A40.htm">
+        <HelpTOCNode Title="Category Property " Url="html/E1C3AC0D.htm" />
+        <HelpTOCNode Title="Name Property " Url="html/9B1962F0.htm" />
+        <HelpTOCNode Title="Target Property " Url="html/F825C3B3.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="726df043-413c-48bd-8648-80113e009729" Title="GetCodeGenerator Methods" Url="html/2F50038.htm">
+        <HelpTOCNode Title="ProcessRecord Method " Url="html/C2EDCBD1.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="a7094fe6-8bff-423a-b651-1b75b56c50bd" Title="GetOptionType Class" Url="html/B01BF27C.htm">
+      <HelpTOCNode Title="GetOptionType Constructor " Url="html/F447A984.htm" />
+      <HelpTOCNode Id="3f734d5e-f0a0-4bd4-af39-b3c74e50ebab" Title="GetOptionType Properties" Url="html/C708C98C.htm">
+        <HelpTOCNode Title="Name Property " Url="html/CC2CCEF4.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="4935f051-8f95-49e9-9d32-1ce8e05d8b4c" Title="GetOptionType Methods" Url="html/21608EE.htm">
+        <HelpTOCNode Title="ProcessRecord Method " Url="html/AC9209D0.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="cc7241bb-954d-4a57-91a8-d365c35cb6d1" Title="GetSourceType Class" Url="html/3CCAC8E3.htm">
+      <HelpTOCNode Title="GetSourceType Constructor " Url="html/70990FFA.htm" />
+      <HelpTOCNode Id="092b88c0-c8a0-4366-bb54-f9a287926854" Title="GetSourceType Properties" Url="html/A253C1D3.htm">
+        <HelpTOCNode Title="Name Property " Url="html/EA252D44.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="952c3396-e2d0-46e9-a005-d6a39022a6f3" Title="GetSourceType Methods" Url="html/538D3C5D.htm">
+        <HelpTOCNode Title="ProcessRecord Method " Url="html/2EF392E.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="c1a01c5e-a3ef-4ffa-909c-4bb06dc746d2" Title="InvokeCodeGenerator Class" Url="html/5DFAD4E0.htm">
+      <HelpTOCNode Title="InvokeCodeGenerator Constructor " Url="html/F269727D.htm" />
+      <HelpTOCNode Id="366735fb-0cb1-431e-9b11-97b5d352f044" Title="InvokeCodeGenerator Properties" Url="html/449395DF.htm">
+        <HelpTOCNode Title="Force Property " Url="html/ADFD8196.htm" />
+        <HelpTOCNode Title="Name Property " Url="html/B1383D36.htm" />
+        <HelpTOCNode Title="Option Property " Url="html/E22AA4CB.htm" />
+        <HelpTOCNode Title="Output Property " Url="html/84881E51.htm" />
+        <HelpTOCNode Title="Source Property " Url="html/C4E6334A.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="85215061-d585-43f0-abc5-71c22f3f2a8b" Title="InvokeCodeGenerator Methods" Url="html/70D6ADC9.htm">
+        <HelpTOCNode Title="ProcessRecord Method " Url="html/596BB55F.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="00d82775-8e47-462c-b9ae-d3850c97a214" Title="InvokeComposite Class" Url="html/89A677FB.htm">
+      <HelpTOCNode Title="InvokeComposite Constructor " Url="html/F86B4E96.htm" />
+      <HelpTOCNode Id="6cba55e8-2c61-4d9c-8498-1ca0e6b8abc5" Title="InvokeComposite Properties" Url="html/5A8DA1C.htm">
+        <HelpTOCNode Title="Branch Property " Url="html/45A784AA.htm" />
+        <HelpTOCNode Title="Force Property " Url="html/1DD0902B.htm" />
+        <HelpTOCNode Title="Option Property " Url="html/661CCB6D.htm" />
+        <HelpTOCNode Title="Output Property " Url="html/A0CF5235.htm" />
+        <HelpTOCNode Title="Source Property " Url="html/1AD1692C.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="841e1f5c-879a-4250-b722-41ca55d2ec0f" Title="InvokeComposite Methods" Url="html/5E9E09D.htm">
+        <HelpTOCNode Title="ProcessRecord Method " Url="html/9B7D9999.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="72c99d2d-4018-4546-b26b-bccd5a2ccc99" Title="NewBranch Class" Url="html/7BDF091D.htm">
+      <HelpTOCNode Title="NewBranch Constructor " Url="html/FD2E39D6.htm" />
+      <HelpTOCNode Id="9a9156de-1808-48f4-8bbe-430aa224b71e" Title="NewBranch Properties" Url="html/8B9F9BF.htm">
+        <HelpTOCNode Title="Nodes Property " Url="html/D03E2A9A.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="6d1b917b-0746-453a-8031-544a6509e582" Title="NewBranch Methods" Url="html/D71A5A69.htm">
+        <HelpTOCNode Title="ProcessRecord Method " Url="html/AAEBDCF3.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="f90fcd6a-2a40-4984-9fb6-cc38c2859c80" Title="NewClassOption Class" Url="html/8D73D528.htm">
+      <HelpTOCNode Title="NewClassOption Constructor " Url="html/A955D0E1.htm" />
+      <HelpTOCNode Id="4babdaeb-3681-4325-b5df-7c487a6facdf" Title="NewClassOption Properties" Url="html/CA810314.htm">
+        <HelpTOCNode Title="AccessModifier Property " Url="html/61605F5C.htm" />
+        <HelpTOCNode Title="BaseClass Property " Url="html/44FA1072.htm" />
+        <HelpTOCNode Title="Constructors Property " Url="html/2C65191.htm" />
+        <HelpTOCNode Title="Imports Property " Url="html/3AD8D4C5.htm" />
+        <HelpTOCNode Title="Name Property " Url="html/C74970B9.htm" />
+        <HelpTOCNode Title="Namespace Property " Url="html/43F67372.htm" />
+        <HelpTOCNode Title="Postfix Property " Url="html/C379941A.htm" />
+        <HelpTOCNode Title="Prefix Property " Url="html/D429CF88.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="88179afd-c450-4547-b8cd-18318e99c967" Title="NewClassOption Methods" Url="html/21364C0E.htm">
+        <HelpTOCNode Title="ProcessRecord Method " Url="html/54EC1E63.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="1c378fde-3a6c-47f0-8775-c82adb86072d" Title="NewComposite Class" Url="html/4F5EA508.htm">
+      <HelpTOCNode Title="NewComposite Constructor " Url="html/10D3712A.htm" />
+      <HelpTOCNode Id="7a6ca8d4-7858-42f2-b56c-03d863446e94" Title="NewComposite Properties" Url="html/819D11E3.htm">
+        <HelpTOCNode Title="Branch Property " Url="html/B0C25320.htm" />
+        <HelpTOCNode Title="Category Property " Url="html/F3E3F115.htm" />
+        <HelpTOCNode Title="Description Property " Url="html/A50429B.htm" />
+        <HelpTOCNode Title="Name Property " Url="html/8764975A.htm" />
+        <HelpTOCNode Title="OptionType Property " Url="html/243FB1B5.htm" />
+        <HelpTOCNode Title="SourceType Property " Url="html/9D928202.htm" />
+        <HelpTOCNode Title="Target Property " Url="html/20802A7D.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="7c97296f-56e0-4ab6-ad52-4bf311bfebe9" Title="NewComposite Methods" Url="html/F7A26E01.htm">
+        <HelpTOCNode Title="ProcessRecord Method " Url="html/DFE7705A.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="4591580e-c3d1-433d-9796-6fa970d2b94e" Title="NewDatabaseServer Class" Url="html/508A37D2.htm">
+      <HelpTOCNode Title="NewDatabaseServer Constructor " Url="html/D851CF53.htm" />
+      <HelpTOCNode Id="2d3e0848-4003-496a-97f4-75efb7044667" Title="NewDatabaseServer Properties" Url="html/B20C630E.htm">
+        <HelpTOCNode Title="ConnectionString Property " Url="html/2C977347.htm" />
+        <HelpTOCNode Title="DataSource Property " Url="html/5BCAF66D.htm" />
+        <HelpTOCNode Title="InitialCatalog Property " Url="html/D1443E75.htm" />
+        <HelpTOCNode Title="IntegratedSecurity Property " Url="html/E4689B2D.htm" />
+        <HelpTOCNode Title="Password Property " Url="html/8014E6DC.htm" />
+        <HelpTOCNode Title="User Property " Url="html/C0B3C2CB.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="09ea1c75-9989-4d82-97ed-278f7c369ba6" Title="NewDatabaseServer Methods" Url="html/73429223.htm">
+        <HelpTOCNode Title="ProcessRecord Method " Url="html/4A6CCC2B.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="56aae5c7-ea4a-493d-a7c9-0018d1e485d5" Title="NewDatabaseTable Class" Url="html/EF1BF00F.htm">
+      <HelpTOCNode Title="NewDatabaseTable Constructor " Url="html/5F2020A7.htm" />
+      <HelpTOCNode Id="40728e6c-d3f5-40ee-91c3-d91475c96b11" Title="NewDatabaseTable Properties" Url="html/617DDC44.htm">
+        <HelpTOCNode Title="Name Property " Url="html/183588B4.htm" />
+        <HelpTOCNode Title="Schema Property " Url="html/E20BAB43.htm" />
+        <HelpTOCNode Title="Server Property " Url="html/914382F9.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="1dd53202-0542-4369-a616-b42c364ed12c" Title="NewDatabaseTable Methods" Url="html/B61C8A18.htm">
+        <HelpTOCNode Title="ProcessRecord Method " Url="html/56A50B36.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="858105a0-2c06-42bf-929c-c4e1b8701e45" Title="NewObjectType Class" Url="html/64D0C3D1.htm">
+      <HelpTOCNode Title="NewObjectType Constructor " Url="html/E5BA9E80.htm" />
+      <HelpTOCNode Id="001dad35-bf31-418e-b664-15e05bc2f038" Title="NewObjectType Properties" Url="html/99CD8873.htm">
+        <HelpTOCNode Title="AssemblyLocation Property " Url="html/FF7B0AFF.htm" />
+        <HelpTOCNode Title="ClassName Property " Url="html/7D4FD396.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="5112b13a-a385-49fc-9311-b9be485d0236" Title="NewObjectType Methods" Url="html/1B9BCBBB.htm">
+        <HelpTOCNode Title="ProcessRecord Method " Url="html/6C56FF91.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="6344a5e3-a035-4408-b4d6-a4363fe6e738" Title="NewSqlQueryOption Class" Url="html/F5E02CF2.htm">
+      <HelpTOCNode Title="NewSqlQueryOption Constructor " Url="html/3546CD94.htm" />
+      <HelpTOCNode Id="0fcc075f-00e6-49ae-9f03-669645a96beb" Title="NewSqlQueryOption Properties" Url="html/70968D70.htm">
+        <HelpTOCNode Title="ExcludePrimaryKey Property " Url="html/861D8D66.htm" />
+        <HelpTOCNode Title="Filter Property " Url="html/A61A216F.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="fc194976-8c26-4755-ac9c-d92d90136264" Title="NewSqlQueryOption Methods" Url="html/C6790E43.htm">
+        <HelpTOCNode Title="ProcessRecord Method " Url="html/C034FAA8.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="954f0b47-ff7a-4133-9d42-abe1478472dd" Title="ObjectFactory Class" Url="html/A395EE45.htm">
+      <HelpTOCNode Title="ObjectFactory Constructor " Url="html/CF4C2415.htm" />
+      <HelpTOCNode Id="cd810354-b4de-42ec-9cfb-1877818b373c" Title="ObjectFactory Methods" Url="html/6AC87381.htm">
+        <HelpTOCNode Id="510c0aa1-4329-4664-8869-9d3f8d57e880" Title="Create Method " Url="html/89016FAF.htm">
+          <HelpTOCNode Title="Create(T) Method " Url="html/106656EA.htm" />
+          <HelpTOCNode Title="Create Method (Type)" Url="html/337609DC.htm" />
+        </HelpTOCNode>
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="9e924774-342c-4564-a807-1b1ca8bfbf78" Title="RegisterAssembly Class" Url="html/5F06E40.htm">
+      <HelpTOCNode Title="RegisterAssembly Constructor " Url="html/695C5B85.htm" />
+      <HelpTOCNode Id="8b9281d2-0f80-4455-b373-c34afc6c6d5a" Title="RegisterAssembly Properties" Url="html/668E2733.htm">
+        <HelpTOCNode Title="Location Property " Url="html/4433E814.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="54f3afc1-c71d-4fa8-893b-c8d50d0a64a0" Title="RegisterAssembly Methods" Url="html/B1A16E35.htm">
+        <HelpTOCNode Title="ProcessRecord Method " Url="html/D80160DE.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="3f3e8f34-92a1-48da-bf10-6356311eb7f2" Title="SetupIoc Class" Url="html/CA332622.htm">
+      <HelpTOCNode Title="SetupIoc Constructor " Url="html/D37AFC12.htm" />
+      <HelpTOCNode Id="25508927-2eb4-4997-83c7-9924bc3f0257" Title="SetupIoc Properties" Url="html/95BCF115.htm">
+        <HelpTOCNode Title="Factory Property " Url="html/371C219.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Title="SetupIoc Methods" Url="html/E2F02645.htm" />
+    </HelpTOCNode>
+    <HelpTOCNode Id="11281c12-791e-4500-bb2d-4f1060186f89" Title="TestPipeline Class" Url="html/5F3986D3.htm">
+      <HelpTOCNode Title="TestPipeline Constructor " Url="html/4F57B9FB.htm" />
+      <HelpTOCNode Id="eb8ce58d-62d7-4f53-b7ca-c95b131e1610" Title="TestPipeline Properties" Url="html/657F1A4D.htm">
+        <HelpTOCNode Title="Input Property " Url="html/D5B42C76.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="ffdaa4a0-35a7-4462-829a-6f602620b89c" Title="TestPipeline Methods" Url="html/6FDB5600.htm">
+        <HelpTOCNode Title="ProcessRecord Method " Url="html/7234D202.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+  </HelpTOCNode>
+  <HelpTOCNode Id="679319f9-3a96-4531-b42f-5f3c80b81aa2" Title="Albatross.CodeGen.PowerShell.Transformation" Url="html/2C757E35.htm">
+    <HelpTOCNode Id="c6cde3af-a7c1-4a58-8621-1912efeb8311" Title="PathInfo2DirectoryInfoAttribute Class" Url="html/3CB9D872.htm">
+      <HelpTOCNode Title="PathInfo2DirectoryInfoAttribute Constructor " Url="html/93C1FF97.htm" />
+      <HelpTOCNode Title="PathInfo2DirectoryInfoAttribute Properties" Url="html/513C6402.htm" />
+      <HelpTOCNode Id="ffc2d78c-b6f6-434f-9857-963949f13c2e" Title="PathInfo2DirectoryInfoAttribute Methods" Url="html/16F81007.htm">
+        <HelpTOCNode Title="Transform Method " Url="html/B738D38B.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="977472de-b6e5-49d6-951a-aa78a5dc5163" Title="String2LeafAttribute Class" Url="html/70B81DC7.htm">
+      <HelpTOCNode Title="String2LeafAttribute Constructor " Url="html/1DD15BD1.htm" />
+      <HelpTOCNode Title="String2LeafAttribute Properties" Url="html/55222550.htm" />
+      <HelpTOCNode Id="8b12bc2b-4fde-4403-a053-ca7ecc2163c8" Title="String2LeafAttribute Methods" Url="html/BA24038C.htm">
+        <HelpTOCNode Title="Transform Method " Url="html/84AC7E0A.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+  </HelpTOCNode>
+  <HelpTOCNode Id="aeb30533-8b0d-4d83-90c6-c2749cf3e7e0" Title="Albatross.CodeGen.SqlServer" Url="html/9727DDEC.htm">
+    <HelpTOCNode Id="a591c96c-9bbf-4c41-a016-eb01853ad8e0" Title="BuildDeclareStatement Class" Url="html/44F9F70B.htm">
+      <HelpTOCNode Title="BuildDeclareStatement Constructor " Url="html/939DCAE2.htm" />
+      <HelpTOCNode Id="dc5c58a5-00ef-495c-824f-9ab8bee97f55" Title="BuildDeclareStatement Properties" Url="html/E3F3F27.htm">
+        <HelpTOCNode Title="Category Property " Url="html/5D614E0.htm" />
+        <HelpTOCNode Title="Description Property " Url="html/68ED19F2.htm" />
+        <HelpTOCNode Title="Name Property " Url="html/622AD3D.htm" />
+        <HelpTOCNode Title="SourceType Property " Url="html/271AC02A.htm" />
+        <HelpTOCNode Title="Target Property " Url="html/6FAF0214.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="80ab6327-56ca-4f55-8caa-b27276d6b390" Title="BuildDeclareStatement Methods" Url="html/1E655779.htm">
+        <HelpTOCNode Id="6be997c6-9b0e-499b-ba3e-74fe35e8a92a" Title="Build Method " Url="html/920B5A46.htm">
+          <HelpTOCNode Title="Build Method (StringBuilder, ParamCollection, Object, ICodeGeneratorFactory)" Url="html/DF45827A.htm" />
+          <HelpTOCNode Title="Build Method (StringBuilder, Object, Object, ICodeGeneratorFactory)" Url="html/2C46D0DC.htm" />
+        </HelpTOCNode>
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="21aa2138-e2d6-42a5-8356-bfc892a3cf51" Title="BuiltInColumnFactory Class" Url="html/F3D960BB.htm">
+      <HelpTOCNode Title="BuiltInColumnFactory Constructor " Url="html/45151ECC.htm" />
+      <HelpTOCNode Id="4c8b76ad-6c81-40ec-b3e2-c4efcff9ef1a" Title="BuiltInColumnFactory Methods" Url="html/5793D5F2.htm">
+        <HelpTOCNode Title="Get Method " Url="html/1DA2CBB1.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="154f3005-ef8d-4994-af55-741ba844e6cc" Title="BuiltInColumns Class" Url="html/48089595.htm">
+      <HelpTOCNode Id="84207cbd-ec62-404e-b21f-050d98031b84" Title="BuiltInColumns Fields" Url="html/75831D25.htm">
+        <HelpTOCNode Title="Items Field" Url="html/3A0401C2.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="9e1fbfed-458d-4d3f-8447-268df660ad62" Title="BuiltInComposites Class" Url="html/923C4ECE.htm">
+      <HelpTOCNode Title="BuiltInComposites Constructor " Url="html/72CE9EEA.htm" />
+      <HelpTOCNode Title="BuiltInComposites Methods" Url="html/95BC3C65.htm" />
+      <HelpTOCNode Id="b6be1d6c-51c7-4261-aefd-ca26ad7ebddc" Title="BuiltInComposites Fields" Url="html/8F0C41CD.htm">
+        <HelpTOCNode Title="Composites Field" Url="html/4A93F63C.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="2cc11275-bf9b-4dbc-ad0c-a6895abba7f4" Title="BuiltInDateTimeColumn Class" Url="html/18CA1F52.htm">
+      <HelpTOCNode Title="BuiltInDateTimeColumn Constructor " Url="html/4EDCEA22.htm" />
+      <HelpTOCNode Id="b5d672cf-9523-4292-9ab0-18a6a3688969" Title="BuiltInDateTimeColumn Methods" Url="html/BBF88C9B.htm">
+        <HelpTOCNode Title="Match Method " Url="html/D756ED4A.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="cde280b9-5ee2-4768-8b4f-98d9c9fd197d" Title="BuiltInStringColumn Class" Url="html/E2608997.htm">
+      <HelpTOCNode Title="BuiltInStringColumn Constructor " Url="html/ACA9C616.htm" />
+      <HelpTOCNode Id="0a6838c4-4bbb-46f3-9ed8-40cd96b1b25f" Title="BuiltInStringColumn Methods" Url="html/7BFF1EC8.htm">
+        <HelpTOCNode Title="Match Method " Url="html/3CDC2CF6.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="e743e7af-8904-4ea7-8847-2dbb725938ca" Title="ColumnEquityComparer Class" Url="html/EF227660.htm">
+      <HelpTOCNode Title="ColumnEquityComparer Constructor " Url="html/9156E8AE.htm" />
+      <HelpTOCNode Id="a02c7a17-0716-4991-8c8b-c5adc1502d60" Title="ColumnEquityComparer Methods" Url="html/712CB6B6.htm">
+        <HelpTOCNode Id="5f69844b-7d94-4a21-b2ea-1d97b39c6f7e" Title="Equals Method " Url="html/BD0496DA.htm">
+          <HelpTOCNode Title="Equals Method (Column, Column)" Url="html/2DAA946E.htm" />
+        </HelpTOCNode>
+        <HelpTOCNode Id="78ce3373-0564-4f10-8c5f-9dc321b43406" Title="GetHashCode Method " Url="html/E819D1BD.htm">
+          <HelpTOCNode Title="GetHashCode Method (Column)" Url="html/3948FA66.htm" />
+        </HelpTOCNode>
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="8ba0e21a-5cec-43e5-918d-32131ce5f631" Title="ColumnSqlTypeBuilder Class" Url="html/180F1684.htm">
+      <HelpTOCNode Title="ColumnSqlTypeBuilder Constructor " Url="html/D2EA1641.htm" />
+      <HelpTOCNode Id="15c3c7da-4fb6-4504-99d3-3bf0ee993677" Title="ColumnSqlTypeBuilder Methods" Url="html/A09DE7C5.htm">
+        <HelpTOCNode Title="Build Method " Url="html/DF69B886.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="7abe506d-6a47-4b9a-9177-27ce0fc075e4" Title="GetSqlVariableName Class" Url="html/7F906091.htm">
+      <HelpTOCNode Title="GetSqlVariableName Constructor " Url="html/876DA2A8.htm" />
+      <HelpTOCNode Id="bd7e3bf5-25f9-430d-b93e-4773c540fe7a" Title="GetSqlVariableName Methods" Url="html/6076ED12.htm">
+        <HelpTOCNode Title="Get Method " Url="html/B71C6681.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="99058c7f-2343-419f-97fd-3d352ca3fa50" Title="GetTableColumns Class" Url="html/1C733EDF.htm">
+      <HelpTOCNode Title="GetTableColumns Constructor " Url="html/EFFCB9A5.htm" />
+      <HelpTOCNode Id="60e8c1fa-a9a7-4bb3-8923-366f6a4e155e" Title="GetTableColumns Methods" Url="html/EDA6D707.htm">
+        <HelpTOCNode Title="Get Method " Url="html/BED4BEFF.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="b5b103a5-3548-45c2-bb0d-926195bacc8f" Title="GetTableIdentityColumn Class" Url="html/C8BBE64F.htm">
+      <HelpTOCNode Title="GetTableIdentityColumn Constructor " Url="html/FA7152AF.htm" />
+      <HelpTOCNode Id="266800d4-91bb-4575-92a3-6e219c871bf8" Title="GetTableIdentityColumn Methods" Url="html/56389095.htm">
+        <HelpTOCNode Title="Get Method " Url="html/6CFACC4F.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="de97e305-1e7c-41f0-8a4a-74d053b596a0" Title="GetTablePrimaryKey Class" Url="html/248AC583.htm">
+      <HelpTOCNode Title="GetTablePrimaryKey Constructor " Url="html/64D9E62F.htm" />
+      <HelpTOCNode Id="87eae9d4-b2da-4b3c-b062-ce01bc0cea93" Title="GetTablePrimaryKey Methods" Url="html/61D7C77.htm">
+        <HelpTOCNode Title="Get Method " Url="html/3D9FBD19.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="994926b5-ca5a-4b56-abcd-bdc396eb56ab" Title="TableCodeGenerator Class" Url="html/2C3F99FB.htm">
+      <HelpTOCNode Title="TableCodeGenerator Constructor " Url="html/1CE55BB9.htm" />
+      <HelpTOCNode Id="d7bd0d2c-826f-4fac-b2f1-ada0289a4edc" Title="TableCodeGenerator Properties" Url="html/B2A9CDC7.htm">
+        <HelpTOCNode Title="Category Property " Url="html/555EC3B9.htm" />
+        <HelpTOCNode Title="Description Property " Url="html/39E91919.htm" />
+        <HelpTOCNode Title="Name Property " Url="html/9A0922A.htm" />
+        <HelpTOCNode Title="SourceType Property " Url="html/EED477D4.htm" />
+        <HelpTOCNode Title="Target Property " Url="html/53FF08D8.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="4ace1cfb-e996-4077-a405-574c8afad67c" Title="TableCodeGenerator Methods" Url="html/1F1048E0.htm">
+        <HelpTOCNode Id="b1daa5dc-e6da-4a1a-b434-ef8e869e1c74" Title="Build Method " Url="html/405D4112.htm">
+          <HelpTOCNode Title="Build Method (StringBuilder, Table, Object, ICodeGeneratorFactory)" Url="html/1EA3E9C8.htm" />
+          <HelpTOCNode Title="Build Method (StringBuilder, Object, Object, ICodeGeneratorFactory)" Url="html/1FC496CF.htm" />
+        </HelpTOCNode>
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="1e87e7ed-b71d-4d57-b193-408344ce0b31" Title="TableDelete Class" Url="html/1527512A.htm">
+      <HelpTOCNode Title="TableDelete Constructor " Url="html/A4F1EB1C.htm" />
+      <HelpTOCNode Id="97c0bd22-483f-4913-bc02-c6e8c4d9d9ad" Title="TableDelete Properties" Url="html/E9B0893B.htm">
+        <HelpTOCNode Title="Description Property " Url="html/44F4AB70.htm" />
+        <HelpTOCNode Title="Name Property " Url="html/F02CF726.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="0aa1d1bd-24e1-4129-b240-f9b40cb476d1" Title="TableDelete Methods" Url="html/7D47C495.htm">
+        <HelpTOCNode Id="84bcbc09-e8ed-46d8-b55f-a6942c996c97" Title="Build Method " Url="html/120787FB.htm">
+          <HelpTOCNode Title="Build Method (StringBuilder, Table, Object, ICodeGeneratorFactory)" Url="html/C28072DA.htm" />
+        </HelpTOCNode>
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="2d1a56f0-824f-449d-8784-1dbc51322046" Title="TableInsert Class" Url="html/68EB5030.htm">
+      <HelpTOCNode Title="TableInsert Constructor " Url="html/B1236D5A.htm" />
+      <HelpTOCNode Id="f245652f-3b99-40c9-8036-9446d359fddc" Title="TableInsert Properties" Url="html/51A1D62B.htm">
+        <HelpTOCNode Title="Description Property " Url="html/E1A50739.htm" />
+        <HelpTOCNode Title="Name Property " Url="html/56E4DFDE.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="5afa7503-e5d7-4a41-a8b7-0162aeccef20" Title="TableInsert Methods" Url="html/BECDC577.htm">
+        <HelpTOCNode Id="cf70754d-939f-45e6-ac85-2814906aa691" Title="Build Method " Url="html/5F55A5FB.htm">
+          <HelpTOCNode Title="Build Method (StringBuilder, Table, Object, ICodeGeneratorFactory)" Url="html/3969C76A.htm" />
+        </HelpTOCNode>
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="9e3ed2fa-05f5-4e11-9bec-8c911637f337" Title="TableInsertWithAudit Class" Url="html/CEC20B02.htm">
+      <HelpTOCNode Title="TableInsertWithAudit Constructor " Url="html/B07CA549.htm" />
+      <HelpTOCNode Id="4d602f8c-48a0-4223-b183-6d38c3dbbfd6" Title="TableInsertWithAudit Properties" Url="html/E1B4EBA7.htm">
+        <HelpTOCNode Title="Description Property " Url="html/9B9F90B7.htm" />
+        <HelpTOCNode Title="Name Property " Url="html/9254CF6E.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="6a4a9522-b39c-4cd5-af41-a1c4de124e37" Title="TableInsertWithAudit Methods" Url="html/498AB86C.htm">
+        <HelpTOCNode Id="8faaa111-aa88-4d6f-aa17-dd8c2dc4e330" Title="Build Method " Url="html/B7423515.htm">
+          <HelpTOCNode Title="Build Method (StringBuilder, Table, Object, ICodeGeneratorFactory)" Url="html/F1EF0304.htm" />
+        </HelpTOCNode>
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="7612aacb-74a9-4ea8-bca5-3051d72ef1d2" Title="TableMergeByID Class" Url="html/D5433378.htm">
+      <HelpTOCNode Title="TableMergeByID Constructor " Url="html/67F6F03D.htm" />
+      <HelpTOCNode Id="fc07c846-9a67-470d-9f0e-c5c811b53029" Title="TableMergeByID Properties" Url="html/648E455F.htm">
+        <HelpTOCNode Title="Description Property " Url="html/497D5322.htm" />
+        <HelpTOCNode Title="Name Property " Url="html/22F9570D.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="81b61d2b-6e71-4c16-b993-d25f0afa7504" Title="TableMergeByID Methods" Url="html/19B2639F.htm">
+        <HelpTOCNode Id="a60831c3-b71f-4df3-8207-2c5a930e697d" Title="Build Method " Url="html/7910D421.htm">
+          <HelpTOCNode Title="Build Method (StringBuilder, Table, Object, ICodeGeneratorFactory)" Url="html/B5CCF58E.htm" />
+        </HelpTOCNode>
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="d9644c2a-7d9a-4234-84c1-0b02d430fde6" Title="TableMergeByPrimaryKey Class" Url="html/CE00B49F.htm">
+      <HelpTOCNode Title="TableMergeByPrimaryKey Constructor " Url="html/FBEB2D61.htm" />
+      <HelpTOCNode Id="66e11e12-4c63-411b-9b35-9808a2a3b20b" Title="TableMergeByPrimaryKey Properties" Url="html/C64A4134.htm">
+        <HelpTOCNode Title="Description Property " Url="html/4ECCE7FD.htm" />
+        <HelpTOCNode Title="Name Property " Url="html/B37EAF12.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="ba4d5798-f46d-4ed9-9eb1-bbf17a5243b5" Title="TableMergeByPrimaryKey Methods" Url="html/5174A740.htm">
+        <HelpTOCNode Id="1b1d91a9-8d2f-4c9b-99b2-a0465fd39f5e" Title="Build Method " Url="html/44FEA75E.htm">
+          <HelpTOCNode Title="Build Method (StringBuilder, Table, Object, ICodeGeneratorFactory)" Url="html/4CA7BB72.htm" />
+        </HelpTOCNode>
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="1c47e514-746e-4c1f-9255-dc5148ec8c8a" Title="TableMergeDelete Class" Url="html/D17D934E.htm">
+      <HelpTOCNode Title="TableMergeDelete Constructor " Url="html/E2ED9A49.htm" />
+      <HelpTOCNode Id="63122f36-b978-4002-adbe-6692c2743ba4" Title="TableMergeDelete Properties" Url="html/E18A4737.htm">
+        <HelpTOCNode Title="Description Property " Url="html/3DC22E90.htm" />
+        <HelpTOCNode Title="Name Property " Url="html/2A38BAC2.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="71a9a170-f647-4696-a5e8-0101f9eccdf9" Title="TableMergeDelete Methods" Url="html/82E03C5D.htm">
+        <HelpTOCNode Id="ff4042a5-ede6-4b6c-abdb-b259a64afd28" Title="Build Method " Url="html/6C040A93.htm">
+          <HelpTOCNode Title="Build Method (StringBuilder, Table, Object, ICodeGeneratorFactory)" Url="html/61913C66.htm" />
+        </HelpTOCNode>
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="7e7db76e-0d67-4a83-8e9c-dd42dfad3ed6" Title="TableMergeInsert Class" Url="html/79750106.htm">
+      <HelpTOCNode Title="TableMergeInsert Constructor " Url="html/55E9F6F7.htm" />
+      <HelpTOCNode Id="ca1cc6d7-ef04-4298-b741-f8ad92a6a68c" Title="TableMergeInsert Properties" Url="html/84D6467D.htm">
+        <HelpTOCNode Title="Description Property " Url="html/97512612.htm" />
+        <HelpTOCNode Title="Name Property " Url="html/6A9A3034.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="602bf2ff-439f-4e0e-8c86-6ad8bc33574f" Title="TableMergeInsert Methods" Url="html/C541303.htm">
+        <HelpTOCNode Id="7e771c48-b1d4-49c5-823e-a6cec8af09e8" Title="Build Method " Url="html/CCA3FA7E.htm">
+          <HelpTOCNode Title="Build Method (StringBuilder, Table, Object, ICodeGeneratorFactory)" Url="html/A47254BE.htm" />
+        </HelpTOCNode>
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="043020d5-c202-4c6f-919d-3e6e22bbcf21" Title="TableMergeJoinByID Class" Url="html/77FA7CFA.htm">
+      <HelpTOCNode Title="TableMergeJoinByID Constructor " Url="html/4E27EF4D.htm" />
+      <HelpTOCNode Id="9985fd53-ee49-4868-8e21-df90488ca758" Title="TableMergeJoinByID Properties" Url="html/7EED1499.htm">
+        <HelpTOCNode Title="Description Property " Url="html/620A1B7.htm" />
+        <HelpTOCNode Title="Name Property " Url="html/D40DE65D.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="22cdccf2-c8b1-4721-8670-822d604e61a5" Title="TableMergeJoinByID Methods" Url="html/8A5AE81A.htm">
+        <HelpTOCNode Id="305deb40-c0f5-4064-bc09-68461b9fa632" Title="Build Method " Url="html/224F53B9.htm">
+          <HelpTOCNode Title="Build Method (StringBuilder, Table, Object, ICodeGeneratorFactory)" Url="html/3AE64FC4.htm" />
+        </HelpTOCNode>
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="567573b2-3710-45cb-b926-fb5e1678895f" Title="TableMergeJoinByPrimaryKey Class" Url="html/43865A63.htm">
+      <HelpTOCNode Title="TableMergeJoinByPrimaryKey Constructor " Url="html/548FDC29.htm" />
+      <HelpTOCNode Id="ca428933-a463-4372-bdcc-28a77f6cc8d6" Title="TableMergeJoinByPrimaryKey Properties" Url="html/D24BA61C.htm">
+        <HelpTOCNode Title="Description Property " Url="html/4E9CBBD0.htm" />
+        <HelpTOCNode Title="Name Property " Url="html/19FE3A1D.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="584b0f31-1d94-45c8-a456-533249f0ddda" Title="TableMergeJoinByPrimaryKey Methods" Url="html/7912BE61.htm">
+        <HelpTOCNode Id="3a58e337-99e0-4c4e-a6d9-e523d0e03786" Title="Build Method " Url="html/9AAFB19A.htm">
+          <HelpTOCNode Title="Build Method (StringBuilder, Table, Object, ICodeGeneratorFactory)" Url="html/4749E178.htm" />
+        </HelpTOCNode>
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="fbb1f9ab-5b60-4aee-8b18-662dba151aff" Title="TableMergeSelect Class" Url="html/D18E9108.htm">
+      <HelpTOCNode Title="TableMergeSelect Constructor " Url="html/E4BE5893.htm" />
+      <HelpTOCNode Id="3a6beeec-a37d-41e7-8bc3-de5e6c25c394" Title="TableMergeSelect Properties" Url="html/BAB44728.htm">
+        <HelpTOCNode Title="Description Property " Url="html/BB4DA91A.htm" />
+        <HelpTOCNode Title="Name Property " Url="html/2B65D974.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="e336c3b0-376a-4d76-92b0-748990adf587" Title="TableMergeSelect Methods" Url="html/82F13E1F.htm">
+        <HelpTOCNode Id="ff504aa4-639e-4b01-af8b-1a52a090ea53" Title="Build Method " Url="html/4F2C44FC.htm">
+          <HelpTOCNode Title="Build Method (StringBuilder, Table, Object, ICodeGeneratorFactory)" Url="html/633FFAAC.htm" />
+        </HelpTOCNode>
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="3958e4bd-82e6-47df-aae7-49d8125a24f2" Title="TableMergeSelectWithAudit Class" Url="html/899C388C.htm">
+      <HelpTOCNode Title="TableMergeSelectWithAudit Constructor " Url="html/B36DAFFF.htm" />
+      <HelpTOCNode Id="530de01d-97d2-46d6-8bb8-83ee3191c47f" Title="TableMergeSelectWithAudit Properties" Url="html/57E6C6A6.htm">
+        <HelpTOCNode Title="Description Property " Url="html/979DD52.htm" />
+        <HelpTOCNode Title="Name Property " Url="html/8FBA850.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="2d3c1662-6e43-4c7f-8f27-0811f5c403b2" Title="TableMergeSelectWithAudit Methods" Url="html/5960E5C.htm">
+        <HelpTOCNode Id="3380ad69-7547-467f-8022-d1f222468121" Title="Build Method " Url="html/6F195922.htm">
+          <HelpTOCNode Title="Build Method (StringBuilder, Table, Object, ICodeGeneratorFactory)" Url="html/2F3B0C8F.htm" />
+        </HelpTOCNode>
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="31583590-725f-4d13-8588-1fd38bb43d67" Title="TableMergeUpdate Class" Url="html/91E4EC67.htm">
+      <HelpTOCNode Title="TableMergeUpdate Constructor " Url="html/126FE5AF.htm" />
+      <HelpTOCNode Id="e59ba576-b7df-41b6-a4fa-06037c58c65f" Title="TableMergeUpdate Properties" Url="html/94417368.htm">
+        <HelpTOCNode Title="Description Property " Url="html/DD36C483.htm" />
+        <HelpTOCNode Title="Name Property " Url="html/BB16CEF0.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="897d55ed-e890-446c-9bb0-4058b5adc563" Title="TableMergeUpdate Methods" Url="html/3DA79994.htm">
+        <HelpTOCNode Id="a439c35f-20fe-45c2-966b-e7c09c03b3c3" Title="Build Method " Url="html/42E7A5B7.htm">
+          <HelpTOCNode Title="Build Method (StringBuilder, Table, Object, ICodeGeneratorFactory)" Url="html/7B20711E.htm" />
+        </HelpTOCNode>
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="5eeeff76-bbab-4284-b8d0-775e6a212518" Title="TableMergeUpdateExcludePrimaryKey Class" Url="html/D8FF1092.htm">
+      <HelpTOCNode Title="TableMergeUpdateExcludePrimaryKey Constructor " Url="html/2416A47C.htm" />
+      <HelpTOCNode Id="dd348217-5f27-4a1b-a173-49d005a4b2e6" Title="TableMergeUpdateExcludePrimaryKey Properties" Url="html/7B38DC2.htm">
+        <HelpTOCNode Title="Description Property " Url="html/7E2348A3.htm" />
+        <HelpTOCNode Title="Name Property " Url="html/87057213.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="2e823c4e-293b-4554-9a48-c5c5a98023c8" Title="TableMergeUpdateExcludePrimaryKey Methods" Url="html/C7B1F4EE.htm">
+        <HelpTOCNode Id="ed9edf3c-f8d3-47d5-815c-7036e34aeacf" Title="Build Method " Url="html/2831A20F.htm">
+          <HelpTOCNode Title="Build Method (StringBuilder, Table, Object, ICodeGeneratorFactory)" Url="html/285D2030.htm" />
+        </HelpTOCNode>
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="6302ba68-f8ff-49cd-9a2e-d65c94d2caae" Title="TableMergeWithAuditByID Class" Url="html/ACBDA145.htm">
+      <HelpTOCNode Title="TableMergeWithAuditByID Constructor " Url="html/77333250.htm" />
+      <HelpTOCNode Id="947b668a-46e0-40f3-a192-74d4778a284f" Title="TableMergeWithAuditByID Properties" Url="html/3462C323.htm">
+        <HelpTOCNode Title="Description Property " Url="html/51AE2555.htm" />
+        <HelpTOCNode Title="Name Property " Url="html/2714C503.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="8cda9c2b-b1f1-411d-8340-1e9b409db7cf" Title="TableMergeWithAuditByID Methods" Url="html/5152BD95.htm">
+        <HelpTOCNode Id="7278274f-e09d-4555-9cc4-ca6ab780cdcb" Title="Build Method " Url="html/FF3CD612.htm">
+          <HelpTOCNode Title="Build Method (StringBuilder, Table, Object, ICodeGeneratorFactory)" Url="html/DF80FBB0.htm" />
+        </HelpTOCNode>
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="052e67f1-139d-47a7-b246-6d429b36b968" Title="TableMergeWithAuditByPrimaryKey Class" Url="html/C6A7CF4D.htm">
+      <HelpTOCNode Title="TableMergeWithAuditByPrimaryKey Constructor " Url="html/6A2D4C7D.htm" />
+      <HelpTOCNode Id="bd63a967-193b-4704-84e4-be3bb080df7e" Title="TableMergeWithAuditByPrimaryKey Properties" Url="html/4A101F5.htm">
+        <HelpTOCNode Title="Description Property " Url="html/D80267FB.htm" />
+        <HelpTOCNode Title="Name Property " Url="html/884B312D.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="a9b80d43-9996-4338-88ae-e068c2aac333" Title="TableMergeWithAuditByPrimaryKey Methods" Url="html/1D206BAE.htm">
+        <HelpTOCNode Id="5271fac5-4481-426d-81d6-ebeddc8e78cc" Title="Build Method " Url="html/EB8F335F.htm">
+          <HelpTOCNode Title="Build Method (StringBuilder, Table, Object, ICodeGeneratorFactory)" Url="html/29370487.htm" />
+        </HelpTOCNode>
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="1b3a3bd3-d807-4f09-a264-f180dada0852" Title="TableSelect Class" Url="html/1D935119.htm">
+      <HelpTOCNode Title="TableSelect Constructor " Url="html/A7A25922.htm" />
+      <HelpTOCNode Id="0fc5472f-b48d-4029-811f-e2a4ee1443dc" Title="TableSelect Properties" Url="html/DAEDF813.htm">
+        <HelpTOCNode Title="Description Property " Url="html/E819BFBE.htm" />
+        <HelpTOCNode Title="Name Property " Url="html/1E229C08.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="d39d06cf-6366-4b15-a59d-95d8414340e7" Title="TableSelect Methods" Url="html/5671C4A6.htm">
+        <HelpTOCNode Id="4dc7e06d-7542-4e0e-a89c-d20ca185060a" Title="Build Method " Url="html/982A1719.htm">
+          <HelpTOCNode Title="Build Method (StringBuilder, Table, Object, ICodeGeneratorFactory)" Url="html/1D57210.htm" />
+        </HelpTOCNode>
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="534c14bc-a82b-4410-94c3-53b0da4bbdaa" Title="TableSelectScopedIdentity Class" Url="html/7052D730.htm">
+      <HelpTOCNode Title="TableSelectScopedIdentity Constructor " Url="html/19F07316.htm" />
+      <HelpTOCNode Id="9f576aee-8ecf-4ad5-8d49-87b5ab373413" Title="TableSelectScopedIdentity Properties" Url="html/E1409B83.htm">
+        <HelpTOCNode Title="Description Property " Url="html/E8BBAE65.htm" />
+        <HelpTOCNode Title="Name Property " Url="html/467EEE86.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="109cd970-830f-4347-a6ed-3a33c62b3d9f" Title="TableSelectScopedIdentity Methods" Url="html/AB3D0E32.htm">
+        <HelpTOCNode Id="3448fbc4-d4e9-4166-bdc4-31ea3728c3ff" Title="Build Method " Url="html/6E21FEAF.htm">
+          <HelpTOCNode Title="Build Method (StringBuilder, Table, Object, ICodeGeneratorFactory)" Url="html/77B96C96.htm" />
+        </HelpTOCNode>
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="aa01df56-dfa1-42df-be91-5bbeb7f02160" Title="TableUpdate Class" Url="html/6C4825B9.htm">
+      <HelpTOCNode Title="TableUpdate Constructor " Url="html/BB69D86D.htm" />
+      <HelpTOCNode Id="b2f74172-26ad-42c7-a627-483bea8a972e" Title="TableUpdate Properties" Url="html/AE5A20A8.htm">
+        <HelpTOCNode Title="Description Property " Url="html/38C9B5BD.htm" />
+        <HelpTOCNode Title="Name Property " Url="html/6DCFE5D2.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="93c0a33c-7248-41ee-95fd-c9b601a235b0" Title="TableUpdate Methods" Url="html/FBC894DE.htm">
+        <HelpTOCNode Id="a370fbb2-44d1-4c47-b33e-c5e8e2c3eb2c" Title="Build Method " Url="html/773E682C.htm">
+          <HelpTOCNode Title="Build Method (StringBuilder, Table, Object, ICodeGeneratorFactory)" Url="html/CC6141D7.htm" />
+        </HelpTOCNode>
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="530c24e9-0ab7-4c70-85c8-a6486afa5cf4" Title="TableUpdateExcludePrimaryKey Class" Url="html/5614C429.htm">
+      <HelpTOCNode Title="TableUpdateExcludePrimaryKey Constructor " Url="html/E3B9837B.htm" />
+      <HelpTOCNode Id="b64bf7c1-22f8-4abe-ac9a-92facb6557a2" Title="TableUpdateExcludePrimaryKey Properties" Url="html/1C125565.htm">
+        <HelpTOCNode Title="Description Property " Url="html/29D0E641.htm" />
+        <HelpTOCNode Title="Name Property " Url="html/BC94431A.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="7d31a0b9-c262-44ad-877d-58ed7399251f" Title="TableUpdateExcludePrimaryKey Methods" Url="html/3053817D.htm">
+        <HelpTOCNode Id="8150625a-dccd-4128-a286-43344ca1c270" Title="Build Method " Url="html/57095079.htm">
+          <HelpTOCNode Title="Build Method (StringBuilder, Table, Object, ICodeGeneratorFactory)" Url="html/4631E15A.htm" />
+        </HelpTOCNode>
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="0ebfd8b9-0553-4a0c-bb54-55945335136a" Title="TableUpdateWithAudit Class" Url="html/C51EB09A.htm">
+      <HelpTOCNode Title="TableUpdateWithAudit Constructor " Url="html/CB760B93.htm" />
+      <HelpTOCNode Id="3b0e0d78-3e1c-4ccb-9af5-ef11bac45f73" Title="TableUpdateWithAudit Properties" Url="html/12EB3600.htm">
+        <HelpTOCNode Title="Description Property " Url="html/C83EBB31.htm" />
+        <HelpTOCNode Title="Name Property " Url="html/78F996A4.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="b50cfce1-9296-4fc0-902f-628be6e983ce" Title="TableUpdateWithAudit Methods" Url="html/7BE8B1E7.htm">
+        <HelpTOCNode Id="e476fe8d-63da-4874-8b9d-403a633dd3e0" Title="Build Method " Url="html/AAD335E2.htm">
+          <HelpTOCNode Title="Build Method (StringBuilder, Table, Object, ICodeGeneratorFactory)" Url="html/B8A1803C.htm" />
+        </HelpTOCNode>
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="29d4b5ac-4c19-4b56-92eb-f86f6c6629cb" Title="TableWhereByID Class" Url="html/F04DA75E.htm">
+      <HelpTOCNode Title="TableWhereByID Constructor " Url="html/497D2246.htm" />
+      <HelpTOCNode Id="e91d584f-2879-4be6-985e-b4ee2179f084" Title="TableWhereByID Properties" Url="html/7D57BEAF.htm">
+        <HelpTOCNode Title="Description Property " Url="html/4579D52E.htm" />
+        <HelpTOCNode Title="Name Property " Url="html/36F459F3.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="f25a3dc6-6afc-439d-937a-608af7457acc" Title="TableWhereByID Methods" Url="html/1C27D9BB.htm">
+        <HelpTOCNode Id="ad20351a-0735-40e8-8972-7b0c750deba7" Title="Build Method " Url="html/CC3CFF7D.htm">
+          <HelpTOCNode Title="Build Method (StringBuilder, Table, Object, ICodeGeneratorFactory)" Url="html/30F3B055.htm" />
+        </HelpTOCNode>
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="8aedaa15-ff9b-4433-82d2-43ce47633da8" Title="TableWhereByPrimaryKey Class" Url="html/12F9FD1.htm">
+      <HelpTOCNode Title="TableWhereByPrimaryKey Constructor " Url="html/6B72F5D2.htm" />
+      <HelpTOCNode Id="43321b77-e612-4f8a-b782-d132720e015e" Title="TableWhereByPrimaryKey Properties" Url="html/1220B5F.htm">
+        <HelpTOCNode Title="Description Property " Url="html/CBE1BAF3.htm" />
+        <HelpTOCNode Title="Name Property " Url="html/D54EE017.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="a0f3c984-6ac6-4340-b4e4-fb7115b40fbc" Title="TableWhereByPrimaryKey Methods" Url="html/2D85AE97.htm">
+        <HelpTOCNode Id="08bc2a55-960a-4e07-90f6-42d275576884" Title="Build Method " Url="html/A8818DDF.htm">
+          <HelpTOCNode Title="Build Method (StringBuilder, Table, Object, ICodeGeneratorFactory)" Url="html/291E67C7.htm" />
+        </HelpTOCNode>
+      </HelpTOCNode>
+    </HelpTOCNode>
+  </HelpTOCNode>
+  <HelpTOCNode Id="ec01e274-8756-411b-8248-8ddc53a1627c" Title="Albatross.CodeGen.UnitTest" Url="html/56BAD780.htm">
+    <HelpTOCNode Id="c3e301db-7882-4e92-a7ef-7de50b3cae66" Title="CodeCheck Class" Url="html/5D413278.htm">
+      <HelpTOCNode Title="CodeCheck Constructor " Url="html/F59517C6.htm" />
+      <HelpTOCNode Id="697ff671-aaeb-416a-82f2-d3e58b4b14d3" Title="CodeCheck Methods" Url="html/2391B57C.htm">
+        <HelpTOCNode Title="FileCheck Method " Url="html/F88860AF.htm" />
+        <HelpTOCNode Title="GenericType Method " Url="html/1184B61.htm" />
+        <HelpTOCNode Title="PathCheck Method " Url="html/207BD288.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="e53918fc-4c50-41ea-8e05-7e28b685d90a" Title="ColumnSqlTypeBuilderTest Class" Url="html/CB95E74.htm">
+      <HelpTOCNode Title="ColumnSqlTypeBuilderTest Constructor " Url="html/C7ABE4EA.htm" />
+      <HelpTOCNode Id="7f91fc54-fcb4-40c4-8afe-716de81f37d6" Title="ColumnSqlTypeBuilderTest Methods" Url="html/98B6FEC8.htm">
+        <HelpTOCNode Title="Run Method " Url="html/CD6B7971.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="dc304fd3-4d58-400c-bca2-f8684d037cae" Title="CompositeGeneratorTest Class" Url="html/3EB7C71E.htm">
+      <HelpTOCNode Title="CompositeGeneratorTest Constructor " Url="html/2AAF33D7.htm" />
+      <HelpTOCNode Id="77b71301-1c41-40cc-8e06-87711ffda752" Title="CompositeGeneratorTest Methods" Url="html/25A41A7.htm">
+        <HelpTOCNode Title="CompositeTest Method " Url="html/A66BFBAD.htm" />
+        <HelpTOCNode Title="CompositeYieldTest Method " Url="html/39CE93F4.htm" />
+        <HelpTOCNode Title="EmptyYieldTest Method " Url="html/41976F3E.htm" />
+        <HelpTOCNode Title="Setup Method " Url="html/30433AA5.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="69de9c07-9139-43f5-ab92-444edd706701" Title="CompositeGeneratorTest Fields" Url="html/D31A686F.htm">
+        <HelpTOCNode Title="container Field" Url="html/4FD8A03A.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="d86e6e79-2d4a-4f01-99d3-65ab92cd8f59" Title="DeclareStatementTest Class" Url="html/638DEDE4.htm">
+      <HelpTOCNode Title="DeclareStatementTest Constructor " Url="html/82A153C9.htm" />
+      <HelpTOCNode Id="f0e28d1f-15e4-4698-b6c9-67b6e29e757c" Title="DeclareStatementTest Methods" Url="html/9EF3D563.htm">
+        <HelpTOCNode Title="BuildDeclareStatement Method " Url="html/B32CCDEC.htm" />
+        <HelpTOCNode Title="DeclareStatementWithoutDeclare Method " Url="html/C4AEAA5C.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="9537d260-578c-4aae-a196-688571e2a2d2" Title="GetReflectionOnlyTypeTest Class" Url="html/E1BB5C91.htm">
+      <HelpTOCNode Title="GetReflectionOnlyTypeTest Constructor " Url="html/86F39B58.htm" />
+      <HelpTOCNode Id="b3a98141-93ba-483a-92eb-2f446126e2e1" Title="GetReflectionOnlyTypeTest Methods" Url="html/A49F2B25.htm">
+        <HelpTOCNode Title="Test Method " Url="html/1553FE75.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="5a869cf0-c8a2-44bd-9880-842904a0a06b" Title="GetSqlVariableNameTest Class" Url="html/CBC827A6.htm">
+      <HelpTOCNode Title="GetSqlVariableNameTest Constructor " Url="html/BFE5E4DF.htm" />
+      <HelpTOCNode Id="817c5747-739f-4a7a-9e49-3e3a0a1ba5fb" Title="GetSqlVariableNameTest Methods" Url="html/10F9221.htm">
+        <HelpTOCNode Title="Test Method " Url="html/765EFC7E.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="f94ca31d-4ce2-4539-8de6-81f00eee044b" Title="Ioc Class" Url="html/F9B0250E.htm">
+      <HelpTOCNode Id="0fd6d642-6a45-4f5c-a146-88b2e2830d75" Title="Ioc Properties" Url="html/E6197F2B.htm">
+        <HelpTOCNode Title="Container Property " Url="html/56EB854A.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="a8c1034c-d246-485e-b49c-dfa4ad312c57" Title="Ioc Methods" Url="html/9A4333CE.htm">
+        <HelpTOCNode Id="8b836d9f-af57-4507-b9f4-fe108d1defab" Title="Create Method " Url="html/E08E965E.htm">
+          <HelpTOCNode Title="Create(T) Method " Url="html/A90D1218.htm" />
+          <HelpTOCNode Title="Create Method (Type)" Url="html/CC412C0F.htm" />
+        </HelpTOCNode>
+      </HelpTOCNode>
+      <HelpTOCNode Id="b8fc4da0-11c8-43e5-8e5a-8bb52c0e8f97" Title="Ioc Fields" Url="html/346E37EC.htm">
+        <HelpTOCNode Title="_lazy Field" Url="html/D549189E.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="68176477-1cac-448e-a9ac-7a4e03d4e841" Title="Setup Class" Url="html/F61C5A40.htm">
+      <HelpTOCNode Title="Setup Constructor " Url="html/B3598D99.htm" />
+      <HelpTOCNode Id="ec9ae945-ade2-4775-a57a-78b2f7900c9e" Title="Setup Methods" Url="html/9F900BEE.htm">
+        <HelpTOCNode Title="Run Method " Url="html/F6C3D9F1.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="a1b9b11c-17ea-4552-80cb-7aeb8b555810" Title="TableInsertTest Class" Url="html/F90401EF.htm">
+      <HelpTOCNode Title="TableInsertTest Constructor " Url="html/F2FE1FB4.htm" />
+      <HelpTOCNode Id="bada47a0-0a2b-4dbe-91be-9d568a0804c8" Title="TableInsertTest Methods" Url="html/AC9187B3.htm">
+        <HelpTOCNode Title="TableInsert Method " Url="html/8812B5E7.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="3eac1d1e-188f-43b0-a907-809dee5c2e83" Title="TableMergeSelectTest Class" Url="html/7C0E75B7.htm">
+      <HelpTOCNode Title="TableMergeSelectTest Constructor " Url="html/5173FC98.htm" />
+      <HelpTOCNode Id="1deba743-a3ed-4963-8831-05fd57be069e" Title="TableMergeSelectTest Methods" Url="html/E517DB9C.htm">
+        <HelpTOCNode Title="MergeSelect Method " Url="html/7D8BED88.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="b3561ec7-5f0e-4111-81cd-385d063a453c" Title="TableMergeUpdateTest Class" Url="html/D5221DC1.htm">
+      <HelpTOCNode Title="TableMergeUpdateTest Constructor " Url="html/F5DE2F2D.htm" />
+      <HelpTOCNode Id="e9afcc5a-18ec-4a34-ad2a-e78f2b21cf90" Title="TableMergeUpdateTest Methods" Url="html/E5E524A4.htm">
+        <HelpTOCNode Title="MergeUpdate Method " Url="html/D3DE20CA.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="1a35a01c-4f3d-451b-ac4b-f3f8d48aa0d6" Title="TableUpdateTest Class" Url="html/F6AD9427.htm">
+      <HelpTOCNode Title="TableUpdateTest Constructor " Url="html/B259D2FD.htm" />
+      <HelpTOCNode Id="76ba410c-5f49-4997-a092-0a88e35206f2" Title="TableUpdateTest Methods" Url="html/850E67A8.htm">
+        <HelpTOCNode Title="Run Method " Url="html/21984284.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="b098ce18-5618-4edb-93d0-0d2279e92c7f" Title="TableWhereTest Class" Url="html/6BB43CEC.htm">
+      <HelpTOCNode Title="TableWhereTest Constructor " Url="html/AC3B1BA3.htm" />
+      <HelpTOCNode Id="09396b81-4cd3-4e2c-9673-13579545610a" Title="TableWhereTest Methods" Url="html/F6017262.htm">
+        <HelpTOCNode Title="Run Method " Url="html/DEAA0745.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="09f3218e-3f2f-40c0-95d1-fd3ee0cea7f2" Title="TestBase Class" Url="html/A103B0CD.htm">
+      <HelpTOCNode Title="TestBase Constructor " Url="html/A5B05F57.htm" />
+      <HelpTOCNode Id="e9de5826-76e8-486f-8f7a-eece659bdedd" Title="TestBase Methods" Url="html/2AB6239A.htm">
+        <HelpTOCNode Title="GetContainer Method " Url="html/9037766C.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="1551ba26-0d72-44d6-9e92-5d2619d345d7" Title="YieldTestCodeGenerator Class" Url="html/8DC687F4.htm">
+      <HelpTOCNode Title="YieldTestCodeGenerator Constructor " Url="html/972DE21E.htm" />
+      <HelpTOCNode Id="b69fe43d-3212-4ceb-8eaf-cbab6a1264e6" Title="YieldTestCodeGenerator Methods" Url="html/FDDB086A.htm">
+        <HelpTOCNode Title="Build Method " Url="html/64CF76EA.htm" />
+        <HelpTOCNode Title="Configure Method " Url="html/20BF7574.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="786d688b-2811-4827-8f7a-167dbb0c82db" Title="YieldTestCodeGenerator Events" Url="html/53907A64.htm">
+        <HelpTOCNode Title="Yield Event" Url="html/E44B14B.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+  </HelpTOCNode>
+  <HelpTOCNode Id="bfa323d3-cb44-4c85-be98-8161c4d22d7d" Title="Albatross.CodeGen.UnitTest.Mocking" Url="html/2F2D61B8.htm">
+    <HelpTOCNode Id="84428b2b-7a0d-406b-a88f-05825d330de0" Title="ContactTable Class" Url="html/F1FE54A6.htm">
+      <HelpTOCNode Title="ContactTable Constructor " Url="html/2E4832E6.htm" />
+      <HelpTOCNode Id="f0d41825-cec2-44b6-8070-64d4c9a5165d" Title="ContactTable Properties" Url="html/A382E379.htm">
+        <HelpTOCNode Title="Columns Property " Url="html/EB3CAD56.htm" />
+        <HelpTOCNode Title="IdentityColumn Property " Url="html/1EF2EA7F.htm" />
+        <HelpTOCNode Title="PrimaryKeys Property " Url="html/ECC47E6.htm" />
+        <HelpTOCNode Title="Schema Property " Url="html/8E1EF651.htm" />
+        <HelpTOCNode Title="TableName Property " Url="html/A0F78D99.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Title="ContactTable Methods" Url="html/38744F67.htm" />
+      <HelpTOCNode Id="7db44278-46a4-473e-81ae-330fd47e2edc" Title="ContactTable Fields" Url="html/ACD74785.htm">
+        <HelpTOCNode Title="Table Field" Url="html/20DF3C98.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="610ca5a5-f411-49d1-81a9-413ec66e7244" Title="IMocking Interface" Url="html/D09FBB15.htm">
+      <HelpTOCNode Id="cbc3fe7a-bf31-4cec-9239-0b79d3682f03" Title="IMocking Methods" Url="html/60E57FF7.htm">
+        <HelpTOCNode Title="Setup Method " Url="html/1B10A687.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="4c47384d-42a1-458b-a61c-b47d60ee6570" Title="SymbolTable Class" Url="html/D01C8340.htm">
+      <HelpTOCNode Title="SymbolTable Constructor " Url="html/341F218D.htm" />
+      <HelpTOCNode Id="62682ed0-7f8d-4c8f-91ea-fba039c52b18" Title="SymbolTable Properties" Url="html/DADA2964.htm">
+        <HelpTOCNode Title="Columns Property " Url="html/BA85EC38.htm" />
+        <HelpTOCNode Title="IdentityColumn Property " Url="html/F8C41FAC.htm" />
+        <HelpTOCNode Title="PrimaryKeys Property " Url="html/2E6458B3.htm" />
+        <HelpTOCNode Title="Schema Property " Url="html/8DC7455D.htm" />
+        <HelpTOCNode Title="TableName Property " Url="html/58F640FB.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Title="SymbolTable Methods" Url="html/F263B840.htm" />
+      <HelpTOCNode Id="99c5ec6c-9343-4def-bfb4-c4f1c1986f52" Title="SymbolTable Fields" Url="html/E9FA58CA.htm">
+        <HelpTOCNode Title="Table Field" Url="html/210A423E.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="41b92246-ca61-41f2-b84e-5305425a2451" Title="TableMocking Class" Url="html/4DD77245.htm">
+      <HelpTOCNode Title="TableMocking Constructor " Url="html/7AA0175D.htm" />
+      <HelpTOCNode Id="46f080cd-3aea-416a-8708-0250e8f93827" Title="TableMocking Properties" Url="html/C1CEB14B.htm">
+        <HelpTOCNode Title="Columns Property " Url="html/44A7FBE6.htm" />
+        <HelpTOCNode Title="IdentityColumn Property " Url="html/9B91CD97.htm" />
+        <HelpTOCNode Title="PrimaryKeys Property " Url="html/F92B34DF.htm" />
+        <HelpTOCNode Title="Schema Property " Url="html/ED730F96.htm" />
+        <HelpTOCNode Title="TableName Property " Url="html/9CF923CD.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="6191242d-804e-41b5-9716-ec1690722751" Title="TableMocking Methods" Url="html/99252B27.htm">
+        <HelpTOCNode Title="Setup Method " Url="html/96CEF63.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+  </HelpTOCNode>
+  <HelpTOCNode Title="Welcome to the [TODO: Add project name]" Url="html/11ea5c43-a58c-4b9a-9039-bc75b2cde823.htm" />
+  <HelpTOCNode Id="ff4db666-6d4b-4b87-85a8-fca7c654bd3f" Title="Version History" Url="html/bcafe075-c63d-4b38-9bc5-b9b7f3499223.htm">
+    <HelpTOCNode Title="Version 1.0.0.0" Url="html/5389aeae-361b-4d3c-939a-ef489289e1fd.htm" />
+  </HelpTOCNode>
+</HelpTOC>
